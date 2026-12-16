@@ -1651,7 +1651,7 @@ FloatingWindow {
             "icon": "palette",
             "sub": [{
                 "id": "bg:theme",
-                "label": I18n.tr("Lucid"),
+                "label": I18n.tr("Sáng Suốt"),
                 "radio": true,
                 "checked": p.background === "theme"
             }, {

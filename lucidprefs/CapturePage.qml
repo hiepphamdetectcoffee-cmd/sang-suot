@@ -142,7 +142,7 @@ Column {
         }
 
         SettingRow {
-            title: page.shotBinds.length > 0 ? I18n.tr("Change them") : I18n.tr("No shortcut reaches LucidShot")
+            title: page.shotBinds.length > 0 ? I18n.tr("Change them") : I18n.tr("No shortcut reaches Sáng Suốt Capture")
             description: I18n.tr("Print opens the capture overlay out of the box. Anything here can be rebound, and the commands are qs ipc call snap open, region, window, screen, text, color, video or edit, and screenshot full, window or text.")
             showDivider: false
 

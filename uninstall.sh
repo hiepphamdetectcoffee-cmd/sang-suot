@@ -62,7 +62,7 @@ if [[ -d "$SHELL_DIR" ]]; then
         rm -f "${XDG_CONFIG_HOME:-$HOME/.config}/autostart/lucid.print-watch.desktop"
         # the settings window's entry, which hands the name back to quickshell's own
         ENTRY="${XDG_DATA_HOME:-$HOME/.local/share}/applications/org.quickshell.desktop"
-        if grep -qs '^Name=Lucid Settings$' "$ENTRY"; then
+        if grep -Eqs '^Name=(Sáng Suốt Settings|Lucid Settings)$' "$ENTRY"; then
             rm -f "$ENTRY"
         fi
         echo "  moved (your settings and pins are still in there)"

@@ -90,7 +90,7 @@ WidgetBody {
                 LText {
                     role: "labelMedium"
                     color: w.inkDim
-                    text: I18n.tr("Lucid on ") + (w.info.os || I18n.tr("Linux"))
+                    text: I18n.tr("Sáng Suốt on ") + (w.info.os || I18n.tr("Linux"))
                 }
 
             }

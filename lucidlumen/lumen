@@ -52,7 +52,9 @@ install_entry() {
 Type=Application
 Name=Lumen
 GenericName=File Manager
+GenericName[vi]=Trình quản lý tệp
 Comment=Browse and organise your files
+Comment[vi]=Duyệt và sắp xếp tệp
 Exec="$here/lumen" %U
 Icon=$here/lumen.svg
 Terminal=false
@@ -64,6 +66,7 @@ Actions=new-window;$mime
 
 [Desktop Action new-window]
 Name=New Window
+Name[vi]=Cửa sổ mới
 Exec="$here/lumen"
 EOF
     update-desktop-database -q "$apps" 2>/dev/null || true

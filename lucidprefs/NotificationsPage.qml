@@ -356,7 +356,7 @@ Column {
             resetKey: "notifSoundName"
             enabled: Prefs.notifSound
             disabledReason: I18n.tr("Sound is switched off.")
-            description: I18n.tr("Lucid's own set. Picking one plays it.")
+            description: I18n.tr("Sáng Suốt's own set. Picking one plays it.")
             stacked: true
 
             Row {

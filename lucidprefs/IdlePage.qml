@@ -34,7 +34,7 @@ Column {
             title: I18n.tr("Status")
             enabled: Idle.installed
             disabledReason: page.installHint
-            description: Idle.summary + (Idle.installed ? I18n.tr(". Lucid writes hypridle's config for you and restarts it whenever something here changes.") : "")
+            description: Idle.summary + (Idle.installed ? I18n.tr(". Sáng Suốt writes hypridle's config for you and restarts it whenever something here changes.") : "")
             warning: Idle.lastError
 
             M3Button {
@@ -51,7 +51,7 @@ Column {
             resetKey: "idleAutostart"
             enabled: Idle.installed
             disabledReason: page.installHint
-            description: Idle.startsAtLogin ? I18n.tr("hypridle comes up with your session, whether or not Lucid is running.") : I18n.tr("hypridle only runs while Lucid starts it.")
+            description: Idle.startsAtLogin ? I18n.tr("hypridle comes up with your session, whether or not Sáng Suốt is running.") : I18n.tr("hypridle only runs while Sáng Suốt starts it.")
 
             M3Switch {
                 checked: Prefs.idleAutostart
@@ -169,7 +169,7 @@ Column {
         SettingRow {
             title: I18n.tr("Lock the screen")
             resetKey: "idleLock"
-            description: I18n.tr("Runs Lucid's own lock screen. Your password gets you back in.")
+            description: I18n.tr("Runs Sáng Suốt's own lock screen. Your password gets you back in.")
 
             M3Switch {
                 checked: Prefs.idleLock
@@ -301,7 +301,7 @@ Column {
             visible: Idle.hasBattery && Idle.acOnline !== ""
             enabled: Prefs.idleSuspend
             disabledReason: I18n.tr("Suspending is off.")
-            description: I18n.tr("Off means the machine only sleeps on battery. Lucid reads %1 to tell.", Idle.acOnline)
+            description: I18n.tr("Off means the machine only sleeps on battery. Sáng Suốt reads %1 to tell.", Idle.acOnline)
             showDivider: false
 
             M3Switch {
@@ -356,7 +356,7 @@ Column {
         SettingRow {
             title: I18n.tr("Let applications keep the screen on")
             resetKey: "idleRespectInhibitors"
-            description: I18n.tr("A video player or a browser playing full screen can ask the system to stay awake. Off means Lucid ignores every one of those requests.")
+            description: I18n.tr("A video player or a browser playing full screen can ask the system to stay awake. Off means Sáng Suốt ignores every one of those requests.")
 
             M3Switch {
                 checked: Prefs.idleRespectInhibitors
@@ -390,7 +390,7 @@ Column {
         SettingRow {
             title: I18n.tr("Written to")
             monoTitle: true
-            description: I18n.tr("Lucid owns this file while idle management is on. Anything that was in it first was copied to hypridle.conf.pre-lucid.")
+            description: I18n.tr("Sáng Suốt owns this file while idle management is on. Anything that was in it first was copied to hypridle.conf.pre-lucid.")
 
             M3Button {
                 variant: "text"

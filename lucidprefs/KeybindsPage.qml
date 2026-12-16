@@ -44,7 +44,7 @@ Column {
 
         SettingRow {
             title: Keybinds.missing ? I18n.tr("No keybinds file yet") : I18n.tr("%1 keybinds", Keybinds.binds.length)
-            description: Keybinds.missing ? I18n.tr("~/.config/lucid/keybinds.json does not exist, so Hyprland is running a small emergency set. Add a keybind to start the file, or re-run the Lucid installer for the full default list.") : I18n.tr("Kept in ~/.config/lucid/keybinds.json. Every change is saved as you make it and Hyprland reloads straight away, so a new key works the moment you save it.") + (Keybinds.sheetKeys !== "" ? I18n.tr(" %1 shows them all, over whatever you are doing.", Keybinds.sheetKeys) : "")
+            description: Keybinds.missing ? I18n.tr("~/.config/lucid/keybinds.json does not exist, so Hyprland is running a small emergency set. Add a keybind to start the file, or re-run the Sáng Suốt installer for the full default list.") : I18n.tr("Kept in ~/.config/lucid/keybinds.json. Every change is saved as you make it and Hyprland reloads straight away, so a new key works the moment you save it.") + (Keybinds.sheetKeys !== "" ? I18n.tr(" %1 shows them all, over whatever you are doing.", Keybinds.sheetKeys) : "")
             warning: page.problems
             showDivider: Keybinds.extraCount > 0
             stacked: true
@@ -142,7 +142,7 @@ Column {
 
             required property string modelData
 
-            title: group.modelData
+            title: Keybinds.displayCategory(group.modelData)
 
             Repeater {
                 model: page.shownBinds.filter((b) => {

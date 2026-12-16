@@ -9,7 +9,7 @@ pragma Singleton
 Singleton {
     id: root
 
-    readonly property string repo: "Sn3akyy1/lucid"
+    readonly property string repo: "hiepphamdetectcoffee-cmd/sang-suot"
     readonly property string releasesUrl: "https://github.com/" + root.repo + "/releases"
     readonly property int everyMs: 86400000 // test-marker
 
@@ -118,28 +118,28 @@ Singleton {
 
     readonly property string status: {
         if (root.current === "")
-            return I18n.tr("Lucid cannot tell which version it is — there is no VERSION file beside shell.qml.");
+            return I18n.tr("Sáng Suốt cannot tell which version it is — there is no VERSION file beside shell.qml.");
 
         if (root.installing)
             return root.flowLabel + ": " + root.phaseText + (root.progressKnown ? " — " + Math.round(root.progress * 100) + "%" : "");
 
         if (root.restartPending)
-            return I18n.tr("%1 is installed. Restart Lucid to finish.", root.flowLabel);
+            return I18n.tr("%1 is installed. Restart Sáng Suốt to finish.", root.flowLabel);
 
         if (root.busy)
             return I18n.tr("Asking GitHub…");
 
         if (root.problem === "offline")
-            return I18n.tr("Could not reach GitHub. Lucid tries again later.");
+            return I18n.tr("Could not reach GitHub. Sáng Suốt tries again later.");
 
         if (root.problem === "ratelimited")
-            return I18n.tr("GitHub is rate-limiting this address. Lucid tries again later.");
+            return I18n.tr("GitHub is rate-limiting this address. Sáng Suốt tries again later.");
 
         if (root.problem === "norelease")
             return I18n.tr("No release has been published yet.");
 
         if (root.problem === "unreadable")
-            return I18n.tr("GitHub answered with something Lucid could not read.");
+            return I18n.tr("GitHub answered with something Sáng Suốt could not read.");
 
         if (root.available)
             return (root.latestName !== "" ? root.latestName + ". " : "") + I18n.tr("Update installs it from the release.");
@@ -228,7 +228,7 @@ Singleton {
         if (root.latestName !== "" && root.latestName.trim().replace(/^v/i, "") !== root.latest)
             body = root.latestName + "\n" + body;
 
-        Quickshell.execDetached(["sh", "-c", "A=$(notify-send -a Lucid -i \"$1\" \"$2\" \"$3\" -A \"open=What's new\" -A \"update=Update\" --wait); case \"$A\" in open) xdg-open \"$4\" ;; update) qs ipc call updates update ;; esac; true", "sh", root.iconPath, "Lucid v" + root.latest + " is out", body, root.latestUrl]);
+        Quickshell.execDetached(["sh", "-c", "A=$(notify-send -a 'Sáng Suốt' -i \"$1\" \"$2\" \"$3\" -A \"open=$5\" -A \"update=$6\" --wait); case \"$A\" in open) xdg-open \"$4\" ;; update) qs ipc call updates update ;; esac; true", "sh", root.iconPath, I18n.tr("Sáng Suốt v%1 is out", root.latest), body, root.latestUrl, I18n.tr("What's new"), I18n.tr("Update")]);
     }
 
     // the mark on its plate: the bare one fades out on a light-mode card
@@ -244,7 +244,7 @@ Singleton {
         }
         root.latest = tag;
         root.latestTag = raw;
-        root.latestName = String(d.name || "").trim().replace(/^lucid\s+/i, "");
+        root.latestName = String(d.name || "").trim().replace(/^(?:lucid|sáng suốt)\s+/i, "");
         root.latestUrl = String(d.html_url || root.releasesUrl);
         root.checkedAt = Date.now();
         root.problem = "";
@@ -256,7 +256,7 @@ Singleton {
         var d = JSON.parse(body);
         var sha = String(d.sha || "");
         if (!/^[0-9a-f]{40}$/.test(sha)) {
-            root.betaProblem = I18n.tr("GitHub answered with something Lucid could not read.");
+            root.betaProblem = I18n.tr("GitHub answered with something Sáng Suốt could not read.");
             return ;
         }
         var c = d.commit || {
@@ -271,6 +271,7 @@ Singleton {
 
     function save() {
         stateFile.setText(JSON.stringify({
+            "repo": root.repo,
             "checkedAt": root.checkedAt,
             "latest": root.latest,
             "tag": root.latestTag,
@@ -287,6 +288,16 @@ Singleton {
         }));
     }
 
+    function noRelease() {
+        root.latest = "";
+        root.latestTag = "";
+        root.latestName = "";
+        root.latestUrl = root.releasesUrl;
+        root.problem = "norelease";
+        root.checkedAt = Date.now();
+        root.save();
+    }
+
     // --- installing ---
 
     // the warning comes first; nothing runs until it is accepted
@@ -301,7 +312,7 @@ Singleton {
             return ;
 
         root.flowChannel = channel;
-        root.flowLabel = channel === "beta" ? I18n.tr("Beta %1", root.betaShort) : I18n.tr("Lucid v%1", root.latest);
+        root.flowLabel = channel === "beta" ? I18n.tr("Beta %1", root.betaShort) : I18n.tr("Sáng Suốt v%1", root.latest);
         root.flow = "confirm";
         root.sheetOpen = true;
     }
@@ -311,6 +322,12 @@ Singleton {
             return ;
 
         var beta = root.flowChannel === "beta";
+        if (!beta && !root.available) {
+            root.flow = "";
+            root.sheetOpen = false;
+            return ;
+        }
+
         var tag = root.latestTag !== "" ? root.latestTag : "v" + root.latest;
         var ref = beta ? root.betaSha : tag;
         var url = "https://codeload.github.com/" + root.repo + "/tar.gz/" + (beta ? root.betaSha : "refs/tags/" + encodeURIComponent(tag));
@@ -323,7 +340,7 @@ Singleton {
             return ;
 
         root.flowChannel = "local";
-        root.flowLabel = I18n.tr("Lucid") + (root.current !== "" ? " v" + root.current : "");
+        root.flowLabel = I18n.tr("Sáng Suốt") + (root.current !== "" ? " v" + root.current : "");
         root.sheetOpen = true;
         root.launch(["--src", Quickshell.shellDir.replace(/\/$/, ""), "--"].concat(args || []));
     }
@@ -646,9 +663,7 @@ Singleton {
                 root.gotResponse = true;
                 if (code === 404) {
                     // a real answer, not a failure: nothing is published yet
-                    root.problem = "norelease";
-                    root.checkedAt = Date.now();
-                    root.save();
+                    root.noRelease();
                 } else if (code === 403 || code === 429)
                     root.problem = "ratelimited";
                 else if (code !== 200)
@@ -671,7 +686,7 @@ Singleton {
         onExited: (code) => {
             root.betaBusy = false;
             if (code !== 0 && root.betaProblem === "")
-                root.betaProblem = I18n.tr("Could not reach GitHub. Lucid tries again later.");
+                root.betaProblem = I18n.tr("Could not reach GitHub. Sáng Suốt tries again later.");
 
         }
 
@@ -684,12 +699,12 @@ Singleton {
                     try {
                         root.takeBeta(t.slice(0, cut));
                     } catch (e) {
-                        root.betaProblem = I18n.tr("GitHub answered with something Lucid could not read.");
+                        root.betaProblem = I18n.tr("GitHub answered with something Sáng Suốt could not read.");
                     }
                 } else if (code === 403 || code === 429) {
-                    root.betaProblem = I18n.tr("GitHub is rate-limiting this address. Lucid tries again later.");
+                    root.betaProblem = I18n.tr("GitHub is rate-limiting this address. Sáng Suốt tries again later.");
                 } else {
-                    root.betaProblem = I18n.tr("Could not reach GitHub. Lucid tries again later.");
+                    root.betaProblem = I18n.tr("Could not reach GitHub. Sáng Suốt tries again later.");
                 }
             }
         }
@@ -814,6 +829,9 @@ Singleton {
         onLoaded: {
             try {
                 var p = JSON.parse(text());
+                if (p.repo !== root.repo)
+                    return ;
+
                 root.checkedAt = p.checkedAt || 0;
                 root.latest = p.latest || "";
                 root.latestTag = p.tag || "";

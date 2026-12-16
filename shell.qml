@@ -106,9 +106,9 @@ ShellRoot {
 
         const where = String(entry.file).replace(Quickshell.env("HOME"), "~");
         if (entry.kind === "video")
-            Quickshell.execDetached(["notify-send", "-a", "LucidShot", "-i", "media-record", I18n.tr("Recording saved"), where]);
+            Quickshell.execDetached(["notify-send", "-a", I18n.tr("Sáng Suốt Capture"), "-i", "media-record", I18n.tr("Recording saved"), where]);
         else
-            Quickshell.execDetached(["sh", "-c", "a=$(notify-send -a LucidShot -i \"$1\" -A \"edit=$4\" -A \"open=$5\" --wait \"$2\" \"$3\"); case \"$a\" in edit) qs ipc call snap edit \"$1\" ;; open) xdg-open \"$1\" ;; esac; true", "sh", entry.file, entry.temp ? I18n.tr("Screenshot copied") : I18n.tr("Screenshot saved"), entry.temp ? I18n.tr("It is on the clipboard only") : where, I18n.tr("Mark up"), I18n.tr("Open")]);
+            Quickshell.execDetached(["sh", "-c", "a=$(notify-send -a \"$6\" -i \"$1\" -A \"edit=$4\" -A \"open=$5\" --wait \"$2\" \"$3\"); case \"$a\" in edit) qs ipc call snap edit \"$1\" ;; open) xdg-open \"$1\" ;; esac; true", "sh", entry.file, entry.temp ? I18n.tr("Screenshot copied") : I18n.tr("Screenshot saved"), entry.temp ? I18n.tr("It is on the clipboard only") : where, I18n.tr("Mark up"), I18n.tr("Open"), I18n.tr("Sáng Suốt Capture")]);
     }
 
     // the bar that speaks for the shell, of however many there are

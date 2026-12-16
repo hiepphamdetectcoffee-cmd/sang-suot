@@ -26,10 +26,10 @@ Item {
     }, {
         "file": "lumen",
         "title": I18n.tr("Lumen"),
-        "blurb": I18n.tr("A file manager of Lucid's own, and every app's file dialog")
+        "blurb": I18n.tr("A file manager of Sáng Suốt's own, and every app's file dialog")
     }, {
         "file": "apps",
-        "title": I18n.tr("Lucid's own apps"),
+        "title": I18n.tr("Sáng Suốt's own apps"),
         "blurb": I18n.tr("Settings, Lumen and Lens, all in the colours of your wallpaper")
     }, {
         "file": "language",

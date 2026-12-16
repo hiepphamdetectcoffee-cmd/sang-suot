@@ -1,13 +1,17 @@
 <div align="center">
 
-<img src="assets/logo.svg" width="96" alt="Lucid">
+<img src="assets/logo.svg" width="96" alt="Sáng Suốt">
 
-# Lucid
+# Sáng Suốt
 
-### Lucid is an ecosystem.
+### Môi trường máy tính để bàn cho Hyprland
 
 A Material 3 Expressive desktop for Hyprland, built on [Quickshell](https://quickshell.org).<br>
 The shell, its own apps, its own icons, pointer and login screen, all coloured by your wallpaper.
+
+Sáng Suốt dùng tiếng Việt mặc định. Bạn có thể đổi ngôn ngữ trong **Cài đặt → Ngôn ngữ**.
+
+Dự án phát triển từ [Lucid của Sn3akyy1](https://github.com/Sn3akyy1/lucid) theo [giấy phép MIT](LICENSE), giữ nguyên thông báo bản quyền gốc.
 
 **[Website](https://sn3akyy1.github.io/lucid/)** &nbsp;·&nbsp;
 **[Install](#install)** &nbsp;·&nbsp;
@@ -30,7 +34,7 @@ The shell, its own apps, its own icons, pointer and login screen, all coloured b
   <a href="https://sn3akyy1.github.io/lucid/"><img alt="Website" src="https://img.shields.io/badge/WEBSITE-SN3AKYY1.GITHUB.IO%2FLUCID-00F0FF?style=for-the-badge&labelColor=00363A"></a>
 </p>
 
-<img src="assets/desktop.webp" alt="The Lucid desktop in blue: a clock, a calendar, the song playing and the weather on the left, battery, system and to-do widgets on the right, and the visualiser along the bottom">
+<img src="assets/desktop.webp" alt="The Sáng Suốt desktop in blue: a clock, a calendar, the song playing and the weather on the left, battery, system and to-do widgets on the right, and the visualiser along the bottom">
 
 </div>
 
@@ -39,13 +43,13 @@ The shell, its own apps, its own icons, pointer and login screen, all coloured b
 > An always-on display when the idle settings turn the screen off; a
 > notification centre rebuilt in Material You, with cards in the corner while
 > the bar is off; your other calendars beside your reminders; a wallpaper sheet
-> in edit mode; and Spotify in Lucid's colours. The shell shows the highlights
+> in edit mode; and Spotify in Sáng Suốt's colours. The shell shows the highlights
 > once after you update; everything is in the
 > [changelog](CHANGELOG.md#v1212--2026-12-02).
 
 > [!NOTE]
 > **Hear about new versions** with **Watch → Custom → Releases** at the top of
-> this page, or let Lucid tell you: it asks GitHub once a day and updates itself
+> this page, or let Sáng Suốt tell you: it asks GitHub once a day and updates itself
 > from *Settings → About* when a release is out. See [Updating](#updating).
 
 ## The ecosystem
@@ -72,7 +76,7 @@ The shell, its own apps, its own icons, pointer and login screen, all coloured b
 
 [**Lumen**](#lumen), files and every file dialog<br>
 [**Lens**](#lens), pictures and videos<br>
-[**LucidShot**](#lucidshot), screenshots, text, colour and recording<br>
+[**Sáng Suốt Capture**](#lucidshot), screenshots, text, colour and recording<br>
 [**Settings**](#settings), the whole desktop without a config file<br>
 [Lyrics, music and the visualiser](#music)<br>
 [Emoji, GIFs and the clipboard](#dock-and-launcher)<br>
@@ -83,8 +87,8 @@ The shell, its own apps, its own icons, pointer and login screen, all coloured b
 
 [One palette from your wallpaper](#theming), light or dark<br>
 Every app themed along: GTK, Qt, KDE, kitty, Zen, VSCodium<br>
-[Icons of Lucid's own](#look-and-motion)<br>
-[A pointer of Lucid's own](#look-and-motion)<br>
+[Icons of Sáng Suốt's own](#look-and-motion)<br>
+[A pointer of Sáng Suốt's own](#look-and-motion)<br>
 [Sounds of its own](#notifications-osd-and-sounds)<br>
 [Motion on springs](#look-and-motion)<br>
 Google Sans Flex, built in
@@ -110,7 +114,7 @@ Google Sans Flex, built in
 </tr>
 <tr>
 <td><img src="assets/bottom-bar.webp" alt="The bar as one strip along the bottom edge"><br><sub><b>The bottom edge.</b> One full bar, the dock's apps in the middle of it.</sub></td>
-<td><img src="assets/lucidshot.webp" alt="LucidShot over a frozen screen"><br><sub><b>LucidShot.</b> Drag out a region or click a window on the frozen screen.</sub></td>
+<td><img src="assets/lucidshot.webp" alt="Sáng Suốt Capture over a frozen screen"><br><sub><b>Sáng Suốt Capture.</b> Drag out a region or click a window on the frozen screen.</sub></td>
 </tr>
 <tr>
 <td><img src="assets/lock-screen.webp" alt="The lock screen with a big two-tone clock, the song playing and the weather"><br><sub><b>The lock screen.</b> Ten styles and widgets you place yourself; the login screen wears it too.</sub></td>
@@ -126,18 +130,18 @@ Google Sans Flex, built in
 
 ## Install
 
-Lucid needs **Arch Linux** and **Hyprland 0.55 or newer** (the installer brings
+Sáng Suốt needs **Arch Linux** and **Hyprland 0.55 or newer** (the installer brings
 Hyprland if it is missing), and installs to `~/.config/quickshell`:
 
 ```sh
-git clone https://github.com/Sn3akyy1/lucid.git
-cd lucid
+git clone https://github.com/hiepphamdetectcoffee-cmd/sang-suot sang-suot
+cd sang-suot
 ./install.sh
 ```
 
-In a Wayland session that opens the installer in a window, with a tour of Lucid
+In a Wayland session that opens the installer in a window, with a tour of Sáng Suốt
 playing while it works: pick what comes with it with switches, enter your
-password once, and answer anything it asks with buttons. **Start Lucid** at the
+password once, and answer anything it asks with buttons. **Start Sáng Suốt** at the
 end puts the new binds live and starts the shell. Without a Wayland session,
 with any option on the command line, or with `--terminal`, it runs in the
 terminal instead. Set a wallpaper from **Settings → General** on first run;
@@ -186,13 +190,13 @@ that is what your colours come from.
 | `--gui` | The installer window, its switches set from the other options given. The default in a Wayland session |
 | `--terminal` | Stays in the terminal |
 | `--no-theming` | Skips the palette layer and leaves `~/.config/lucid` and `~/.config/matugen` alone |
-| `--no-hypr` | Keeps your Hyprland config. Lucid's binds, rules, blur and autostart are not installed |
-| `--with-hypr` | Reinstalls Lucid's Hyprland config even when one is in place |
+| `--no-hypr` | Keeps your Hyprland config. Sáng Suốt's binds, rules, blur and autostart are not installed |
+| `--with-hypr` | Reinstalls Sáng Suốt's Hyprland config even when one is in place |
 | `--no-apps` | Doesn't install the apps the dock ships pinned (Zen, VSCodium, Spotify, Vesktop, Steam, Proton VPN) |
 | `--no-look` | Leaves kitty, starship, fastfetch, your shell rc files, VSCode and GTK alone |
 | `--no-plugins` | Doesn't build the tilting-cursor plugin |
 | `--no-sddm` | Leaves the login screen theme out |
-| `--login-screen` | Makes Lucid's theme the one the login screen shows (`Current=lucid`, backed up first) |
+| `--login-screen` | Makes Sáng Suốt's theme the one the login screen shows (`Current=lucid`, backed up first) |
 | `--skip-deps` | Never installs packages, only reports what is missing |
 | `-y`, `--yes` | Accepts every prompt |
 
@@ -204,7 +208,7 @@ From v1.21 on, **Settings → About** has an **Update** button whenever a new
 release is out (the notification that announces it has one too): a warning,
 your password once, then a pop-up with a progress bar that also asks anything
 the installer would ask in a terminal. It runs that release's own installer and
-offers to restart Lucid at the end. The password goes to `sudo` once and is
+offers to restart Sáng Suốt at the end. The password goes to `sudo` once and is
 never stored. Only a published release counts, unless you turn on **Beta
 updates**, which offers the newest commit on `main` and warns that beta builds
 are untested. By hand it is the same as installing:
@@ -218,8 +222,8 @@ git pull
 <summary><b>How the update check works, and older versions</b></summary>
 <br>
 
-Once a day Lucid asks GitHub's public API for the newest release, a plain
-`curl` for `api.github.com/repos/Sn3akyy1/lucid/releases/latest` that carries
+Once a day Sáng Suốt asks GitHub's public API for the newest release, a plain
+`curl` for `api.github.com/repos/hiepphamdetectcoffee-cmd/sang-suot/releases/latest` that carries
 nothing about you, and posts one notification per version. *Settings → About*
 shows what it found and turns it off.
 
@@ -229,7 +233,7 @@ qs ipc call updates check    # ask now
 qs ipc call updates update   # install the new release (warning first)
 ```
 
-Older versions stay on the [releases page](https://github.com/Sn3akyy1/lucid/releases)
+Pre-fork Lucid versions stay on the [upstream releases page](https://github.com/Sn3akyy1/lucid/releases)
 and as tags: `git clone --branch v1.20.1 https://github.com/Sn3akyy1/lucid.git`.
 
 </details>
@@ -286,7 +290,7 @@ it on the top or the bottom edge, and it slides over to the new one.
   month with reminders, timers and a pomodoro, a stopwatch and world clocks.
 - **System**: whichever of Wi-Fi, Bluetooth, the volume and its level, the
   microphone and the battery you pick, opening onto the control centre.
-- **Start** opens the launcher, drawn as the dock's launcher button, Lucid's
+- **Start** opens the launcher, drawn as the dock's launcher button, Sáng Suốt's
   mark, your distro's logo, your picture or the word Start. **Apps** puts the
   dock's apps on the bar, with dots, names, menus and drag to reorder.
 - **On the bottom edge** the dock steps aside, and on a full bar the launcher
@@ -389,7 +393,7 @@ size and own options, and snaps to the edges, the centre lines and the others.
 <br>
 
 Turned on in **Settings → General → Desktop icons**. Icons from your icon theme
-(or Lucid's own), thumbnails, the Trash and your drives; click, Ctrl- or
+(or Sáng Suốt's own), thumbnails, the Trash and your drives; click, Ctrl- or
 Shift-click or draw a box, drag into folders, the Trash, a drive or another app.
 Right-click for Cut, Copy, Rename and Delete along the top, *Open With*, Quick
 Look (Space), *Get Info*, Compress and Extract, *Send To* (folders and phones),
@@ -420,7 +424,7 @@ toolbar opens the bar, dock, widgets and wallpaper; **Undo** (Ctrl+Z) and
 ### Lumen
 
 <details>
-<summary><b>A file manager of Lucid's own, and every app's file dialog</b></summary>
+<summary><b>A file manager of Sáng Suốt's own, and every app's file dialog</b></summary>
 <br>
 
 <img src="assets/lumen.webp" alt="Lumen">
@@ -453,13 +457,15 @@ Details, slideshow, full screen, and sending to your phone.
 
 </details>
 
-### LucidShot
+<a id="lucidshot"></a>
+
+### Sáng Suốt Capture
 
 <details>
 <summary><b>Screenshots, recordings, text and colours from one toolbar</b></summary>
 <br>
 
-<img src="assets/lucidshot.webp" alt="LucidShot">
+<img src="assets/lucidshot.webp" alt="Sáng Suốt Capture">
 
 Print freezes the screen under a toolbar: **Screenshot**, **Record**, **Text** or
 **Colour**, of a region, a window or the whole screen. A magnifier, edges that
@@ -515,7 +521,7 @@ while nothing plays.
   included, and fingerprint login if you want it.
 - **Session screen** (`SUPER`+`Esc`): lock, sleep, log out, restart and shut
   down on expressive shapes; the ones that cost you work ask twice.
-- **Authentication**: Lucid is the session's polkit agent, so every
+- **Authentication**: Sáng Suốt is the session's polkit agent, so every
   administrator prompt comes up in its own dialog.
 
 </details>
@@ -523,7 +529,7 @@ while nothing plays.
 ### Notifications, OSD and sounds
 
 <details>
-<summary><b>Grouped notifications, a notch OSD, toasts and Lucid's own sounds</b></summary>
+<summary><b>Grouped notifications, a notch OSD, toasts and Sáng Suốt's own sounds</b></summary>
 <br>
 
 Notifications are grouped by app with inline reply and progress bars, the
@@ -533,7 +539,7 @@ Lock and Num Lock as a card or as a notch rising out of the bottom edge, and
 with the dock a notch too, the dock itself turns into it. **Toasts** say small
 things under the bar, and any script can raise one
 (`qs ipc call -- toast show game "Game Mode On"`). **Sounds**: eight
-notification sounds and the system's own, synthesised for Lucid, each with a
+notification sounds and the system's own, synthesised for Sáng Suốt, each with a
 switch.
 
 </details>
@@ -561,7 +567,7 @@ each update. Among the pages:
 - **Notifications**, **Idle** (hypridle with sliders), **Storage** (what fills
   the disk, as a map), **Date & Time** (location, weather, units, time zone)
 - **Environment**: cursor, icons, GTK and Qt themes and fonts, set everywhere at
-  once, Lucid's own pointer included
+  once, Sáng Suốt's own pointer included
 - **Startup**: apps at login, system autostart and environment variables
 - **Language**: the shell in another language (Spanish, Russian, Turkish and
   German come with it), and adding, importing or exporting a translation as a
@@ -595,7 +601,7 @@ makes workspaces of your own.
 ### Look and motion
 
 <details>
-<summary><b>Springs, Lucid's own icons and Lucid's own pointer</b></summary>
+<summary><b>Springs, Sáng Suốt's own icons and Sáng Suốt's own pointer</b></summary>
 <br>
 
 - **Jelly motion.** Panels, pills, menus, the dock, the OSD and widgets settle
@@ -639,10 +645,10 @@ post_hook = 'pkill -USR1 myapp'   # optional: tell the app to reload
 ```
 
 *Settings → Colours* lists every template with how its last render went, adds
-the ones Lucid ships for apps you have, and takes your own from a file or a
+the ones Sáng Suốt ships for apps you have, and takes your own from a file or a
 link. *Settings → Palettes* adds themes from a gallery of a few hundred base16
 and base24 schemes, from any scheme repo or file, or from its editor, and
-exports the palette on screen as a Lucid palette or base16 YAML.
+exports the palette on screen as a Sáng Suốt palette or base16 YAML.
 
 ```sh
 python3 ~/.config/lucid/add-theme.py <repo-url|file|folder> [--list] [--variant <name>] [--name <label>]
@@ -653,7 +659,7 @@ python3 ~/.config/lucid/add-theme.py <repo-url|file|folder> [--list] [--variant 
 ## Keybinds
 
 <details>
-<summary><b>The binds Lucid ships</b> &nbsp;(<code>SUPER</code> + <code>/</code> shows them all, and Settings → Keybinds changes any of them)</summary>
+<summary><b>The binds Sáng Suốt ships</b> &nbsp;(<code>SUPER</code> + <code>/</code> shows them all, and Settings → Keybinds changes any of them)</summary>
 <br>
 
 | Key | Does |
@@ -669,7 +675,7 @@ python3 ~/.config/lucid/add-theme.py <repo-url|file|folder> [--list] [--variant 
 | `SUPER` + `W` | Workspace overview (or a three-finger swipe) |
 | `SUPER` + `Esc` | Session screen |
 | `CTRL` + `ALT` + `TAB` | Window switcher, newest first (`+SHIFT` steps back) |
-| `Print` / `SUPER` + `D` | LucidShot |
+| `Print` / `SUPER` + `D` | Sáng Suốt Capture |
 | `SUPER` + `Print` | Whole screen |
 | `SUPER` + `SHIFT` + `T` / `C` | Copy text / pick a colour |
 | `SUPER` + `E` | Lumen |
@@ -772,7 +778,7 @@ Lumen and Lens run as their own processes with launchers of their own:
 | `cava` `songrec` | The visualiser and song identification |
 | `brightnessctl` `upower` `hypridle` `hyprsunset` | Brightness, battery, idle and night light |
 | `polkit` `accountsservice` | Administrator prompts and the Users page |
-| `librsvg` `python-cairo` | Lucid's pointer and the cursor shadow switch |
+| `librsvg` `python-cairo` | Sáng Suốt's pointer and the cursor shadow switch |
 | `xdg-desktop-portal-hyprland` `xdg-desktop-portal-gtk` | Screen sharing and portals |
 | `smartmontools` `udisks2` `inotify-tools` | Drive health, mounting, the camera toast |
 | `curl` `libnotify` `xdg-utils` `noto-fonts-emoji` | Weather, lyrics, notifications, links, emoji |
@@ -788,7 +794,7 @@ Lumen and Lens run as their own processes with launchers of their own:
 equivalent you already have counts, and Steam brings the Vulkan drivers for the
 graphics cards you have.
 
-**Fonts:** Google Sans Flex ships with Lucid under the Open Font License, so
+**Fonts:** Google Sans Flex ships with Sáng Suốt under the Open Font License, so
 nothing needs installing; any installed font can be picked in Settings.
 
 </details>
@@ -816,13 +822,13 @@ can be changed in Settings → General.
 <summary><b>Nothing appears when I run <code>qs</code></b></summary>
 <br>
 
-Check `qs log` for QML errors, and make sure you are on Hyprland: Lucid needs
+Check `qs log` for QML errors, and make sure you are on Hyprland: Sáng Suốt needs
 its Wayland protocols and will not run on other compositors.
 
 </details>
 
 <details>
-<summary><b>Another app's notifications show instead of Lucid's</b></summary>
+<summary><b>Another app's notifications show instead of Sáng Suốt's</b></summary>
 <br>
 
 `org.freedesktop.Notifications` belongs to whoever takes it first, and an
@@ -874,7 +880,7 @@ or copy `support/cava/quickshell.conf` there.
 <br>
 
 Qt refuses threaded OpenGL on the NVIDIA driver, which pins animations to about
-60 fps. Lucid starts through `~/.config/lucid/launch-shell.sh`, which moves such
+60 fps. Sáng Suốt starts through `~/.config/lucid/launch-shell.sh`, which moves such
 machines to Qt's Vulkan backend; `launch-shell.sh --explain` says what it
 decided, and `LUCID_RHI_BACKEND=vulkan` or `opengl` overrides it.
 
@@ -900,8 +906,8 @@ scale, and size the shell with *Interface size* in Settings → General instead.
 ## Contributing
 
 Issues and pull requests are welcome. For a bug, `qs log` and your Hyprland
-version help a lot. A good part of Lucid is the work of its contributors, above
-all **Ciro Rivera**, Lucid's co-developer:
+version help a lot. A good part of Sáng Suốt comes from upstream Lucid's
+contributors, including **Ciro Rivera**, Lucid's co-developer:
 
 <a href="https://github.com/Sn3akyy1/lucid/graphs/contributors"><img src="https://contrib.rocks/image?repo=Sn3akyy1/lucid" alt="Contributors"></a>
 

@@ -10,7 +10,7 @@ Column {
     property bool hiddenForm: false
     property string hiddenSsid: ""
     property string hiddenPsk: ""
-    property string hotspotSsid: I18n.tr("Lucid Hotspot")
+    property string hotspotSsid: I18n.tr("Sáng Suốt Hotspot")
     property string hotspotPsk: ""
     readonly property var wifi: Net.wifiDevice
     readonly property bool wifiOn: Networking.wifiEnabled
@@ -384,7 +384,7 @@ Column {
 
         SettingRow {
             title: Net.vpns.length === 0 ? I18n.tr("No VPN set up") : (Net.activeVpn ? I18n.tr("Connected to %1", Net.activeVpn.name) : I18n.tr("Not connected"))
-            description: Net.vpns.length === 0 ? I18n.tr("Lucid lists whatever NetworkManager already knows. Import a config with nmcli or nm-connection-editor and it turns up here.") : I18n.tr("One at a time, the way NetworkManager handles it.")
+            description: Net.vpns.length === 0 ? I18n.tr("Sáng Suốt lists whatever NetworkManager already knows. Import a config with nmcli or nm-connection-editor and it turns up here.") : I18n.tr("One at a time, the way NetworkManager handles it.")
             showDivider: Net.vpns.length > 0
         }
 

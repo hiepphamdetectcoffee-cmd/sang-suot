@@ -176,7 +176,7 @@ WidgetBody {
             KdeConnect.browse(w.dev.id);
             w.say(I18n.tr("Opening its files"));
         } else if (what === "ping") {
-            KdeConnect.ping(w.dev.id, I18n.tr("Ping from Lucid"));
+            KdeConnect.ping(w.dev.id, I18n.tr("Ping from Sáng Suốt"));
             w.say(I18n.tr("Pinged"));
         } else if (what === "next") {
             w.nextDevice();

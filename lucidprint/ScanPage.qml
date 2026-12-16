@@ -203,7 +203,7 @@ Item {
             role: "bodyLarge"
             color: Theme.subtext
             wrapMode: Text.Wrap
-            text: page.trouble === "nosane" ? I18n.tr("It is what lets this computer talk to scanners. Lucid installs it and asks for your password.") : I18n.tr("Check it is switched on and plugged in. Just installed SANE? Unplug the USB cable and plug it in again.")
+            text: page.trouble === "nosane" ? I18n.tr("It is what lets this computer talk to scanners. Sáng Suốt installs it and asks for your password.") : I18n.tr("Check it is switched on and plugged in. Just installed SANE? Unplug the USB cable and plug it in again.")
         }
 
         Row {

@@ -223,7 +223,7 @@ Item {
         font.family: Theme.fontFamily
         font.pixelSize: Theme.barFs(13)
         font.weight: Font.DemiBold
-        text: I18n.tr("Lucid Settings")
+        text: I18n.tr("Sáng Suốt Settings")
     }
 
     TextMetrics {

@@ -62,7 +62,7 @@ Column {
 
         SettingRow {
             title: I18n.tr("Not set up")
-            warning: I18n.tr("This page writes ~/.config/hypr/lucid-startup.lua, and your Hyprland config does not read it. Run the installer with --with-hypr, or copy Lucid's modules/startup.lua into ~/.config/hypr/modules/ and add require(\"modules.startup\") to hyprland.lua, after modules.env.")
+            warning: I18n.tr("This page writes ~/.config/hypr/lucid-startup.lua, and your Hyprland config does not read it. Run the installer with --with-hypr, or copy Sáng Suốt's modules/startup.lua into ~/.config/hypr/modules/ and add require(\"modules.startup\") to hyprland.lua, after modules.env.")
             showDivider: false
         }
 
@@ -242,7 +242,7 @@ Column {
 
         SettingRow {
             title: Startup.xdgBySession ? I18n.tr("Started by your session") : I18n.tr("Start them with Hyprland")
-            description: Startup.xdgBySession ? I18n.tr("Your session manager already starts these, so the switches below are all there is to it.") : I18n.tr("Hyprland on its own does not start these, so an app's own \"start at login\" does nothing. On, Lucid starts them at your next login the way a desktop session would.")
+            description: Startup.xdgBySession ? I18n.tr("Your session manager already starts these, so the switches below are all there is to it.") : I18n.tr("Hyprland on its own does not start these, so an app's own \"start at login\" does nothing. On, Sáng Suốt starts them at your next login the way a desktop session would.")
             resetKey: Startup.xdgBySession ? "" : "startupXdg"
 
             M3Switch {
@@ -443,7 +443,7 @@ Column {
 
         SettingRow {
             title: I18n.tr("Suggested for this machine")
-            description: !Startup.configProbed ? I18n.tr("Looking…") : (Startup.suggestions.length > 0 ? I18n.tr("Each one fixes something Lucid found here.") : I18n.tr("Nothing this machine needs. Lucid suggests a variable only when it finds what the variable fixes: Java apps, a machine with an NVIDIA card alone, a screen scaled to 2× or more."))
+            description: !Startup.configProbed ? I18n.tr("Looking…") : (Startup.suggestions.length > 0 ? I18n.tr("Each one fixes something Sáng Suốt found here.") : I18n.tr("Nothing this machine needs. Sáng Suốt suggests a variable only when it finds what the variable fixes: Java apps, a machine with an NVIDIA card alone, a screen scaled to 2× or more."))
             stacked: Startup.suggestions.length > 0
 
             Column {

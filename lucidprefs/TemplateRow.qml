@@ -25,7 +25,7 @@ SettingRow {
         case "ok":
             return I18n.tr("Coloured on the last change");
         case "skipped":
-            return I18n.tr("Written by Lucid itself under this palette");
+            return I18n.tr("Written by Sáng Suốt itself under this palette");
         case "failed":
             return I18n.tr("Did not render on the last change");
         case "off":

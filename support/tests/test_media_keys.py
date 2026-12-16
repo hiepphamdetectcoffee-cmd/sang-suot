@@ -83,6 +83,28 @@ class MediaKeys(unittest.TestCase):
 
 
 class RuntimeGuards(unittest.TestCase):
+    def test_updater_cache_is_scoped_before_restoring_release_or_beta(self):
+        with open(os.path.join(ROOT, "Updates.qml"), encoding="utf-8") as f:
+            source = f.read()
+
+        self.assertIn('"repo": root.repo', source.split("function save()", 1)[1])
+        load = source.split("id: stateFile", 1)[1]
+        guard = 'if (p.repo !== root.repo)\n                    return ;'
+        self.assertLess(load.index(guard), load.index("root.latest = p.latest"))
+        self.assertLess(load.index(guard), load.index("root.betaSha = p.betaSha"))
+
+    def test_missing_release_clears_cached_offer(self):
+        with open(os.path.join(ROOT, "Updates.qml"), encoding="utf-8") as f:
+            source = f.read()
+
+        response = source.split("if (code === 404) {", 1)[1].split("} else", 1)[0]
+        self.assertIn("root.noRelease();", response)
+        clear = source.split("function noRelease() {", 1)[1].split("\n    }", 1)[0]
+        for field in ("latest", "latestTag", "latestName"):
+            self.assertIn(f'root.{field} = "";', clear)
+        self.assertIn("root.latestUrl = root.releasesUrl;", clear)
+        self.assertIn("root.save();", clear)
+
     def test_update_questions_guard_null_state(self):
         with open(os.path.join(ROOT, "lucidupdate", "UpdateCard.qml"), encoding="utf-8") as f:
             source = f.read()

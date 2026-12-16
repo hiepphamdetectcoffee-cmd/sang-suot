@@ -36,7 +36,7 @@ Column {
             return "";
 
         if (HyprConfig.moduleProbed && !HyprConfig.moduleInstalled)
-            return I18n.tr("Your Hyprland config does not read ~/.config/hypr/lucid-settings.lua, where these go. Run the installer with --with-hypr, or add Lucid's modules/settings.lua and require it in hyprland.lua.");
+            return I18n.tr("Your Hyprland config does not read ~/.config/hypr/lucid-settings.lua, where these go. Run the installer with --with-hypr, or add Sáng Suốt's modules/settings.lua and require it in hyprland.lua.");
 
         if (!HyprConfig.cursorPlugin)
             return I18n.tr("The pointer moves through hypr-dynamic-cursors, a Hyprland plugin that is not loaded right now.");
@@ -58,7 +58,7 @@ Column {
         SettingRow {
             title: I18n.tr("Use legacy cursor theme")
             resetKey: "envLegacyCursor"
-            description: I18n.tr("Turns off Lucid's own pointers, drawn in your palette's colours, and uses a cursor theme installed on this machine instead.")
+            description: I18n.tr("Turns off Sáng Suốt's own pointers, drawn in your palette's colours, and uses a cursor theme installed on this machine instead.")
 
             M3Switch {
                 checked: Prefs.envLegacyCursor
@@ -73,7 +73,7 @@ Column {
         SettingRow {
             title: I18n.tr("Cursor theme")
             resetKey: Prefs.envLegacyCursor ? "" : "envCursorSet"
-            description: Prefs.envLegacyCursor ? I18n.tr("Applied to GTK, Qt, XWayland and Hyprland at once. The pointer on screen changes as soon as you pick one; applications you open later pick it up from the environment.") : I18n.tr("How Lucid draws the pointer, in your palette's colours. Nimbus has Bibata Modern's soft, rounded shapes and a ring that spins while something loads.")
+            description: Prefs.envLegacyCursor ? I18n.tr("Applied to GTK, Qt, XWayland and Hyprland at once. The pointer on screen changes as soon as you pick one; applications you open later pick it up from the environment.") : I18n.tr("How Sáng Suốt draws the pointer, in your palette's colours. Nimbus has Bibata Modern's soft, rounded shapes and a ring that spins while something loads.")
             warning: Prefs.envLegacyCursor && Env.cursorMissing ? I18n.tr("“%1” is not installed on this machine any more.", Prefs.envCursorTheme) : ""
 
             M3Button {
@@ -320,7 +320,7 @@ Column {
         SettingRow {
             visible: HyprConfig.liveRead && !HyprConfig.cursorPlugin && HyprConfig.pluginScriptFound
             title: I18n.tr("Cursor plugin")
-            description: HyprConfig.pluginBuilding ? I18n.tr("Building it for the Hyprland on this machine… this takes about a minute.") : I18n.tr("Tilting and finding the pointer come from hypr-dynamic-cursors, a Hyprland plugin Lucid builds here for the exact Hyprland you have. It needs git and base-devel, and no password.")
+            description: HyprConfig.pluginBuilding ? I18n.tr("Building it for the Hyprland on this machine… this takes about a minute.") : I18n.tr("Tilting and finding the pointer come from hypr-dynamic-cursors, a Hyprland plugin Sáng Suốt builds here for the exact Hyprland you have. It needs git and base-devel, and no password.")
             warning: HyprConfig.pluginError
             showDivider: false
 
@@ -420,7 +420,7 @@ Column {
         SettingRow {
             title: I18n.tr("Use legacy icons")
             resetKey: "envLegacyIcons"
-            description: I18n.tr("Turns off Lucid's own icons, coloured by Matugen from your wallpaper, and uses your GTK icon theme instead: on the desktop, the dock, the launcher, the tray and in Lumen.")
+            description: I18n.tr("Turns off Sáng Suốt's own icons, coloured by Matugen from your wallpaper, and uses your GTK icon theme instead: on the desktop, the dock, the launcher, the tray and in Lumen.")
 
             M3Switch {
                 checked: Prefs.envLegacyIcons
@@ -435,7 +435,7 @@ Column {
         SettingRow {
             title: I18n.tr("Icon theme")
             resetKey: Prefs.envLegacyIcons ? "" : "envIconSet"
-            description: Prefs.envLegacyIcons ? I18n.tr("Used by application menus, file managers and the shell's own dock. The dock follows a change straight away; open applications repaint when they next redraw.") : I18n.tr("How Lucid draws files, folders and apps, in your wallpaper's colours. Gravity is lit softly from above; Gravity (Simplified) is the same set in flat tones.")
+            description: Prefs.envLegacyIcons ? I18n.tr("Used by application menus, file managers and the shell's own dock. The dock follows a change straight away; open applications repaint when they next redraw.") : I18n.tr("How Sáng Suốt draws files, folders and apps, in your wallpaper's colours. Gravity is lit softly from above; Gravity (Simplified) is the same set in flat tones.")
             warning: Prefs.envLegacyIcons && Env.iconMissing ? I18n.tr("“%1” is not installed on this machine any more.", Prefs.envIconTheme) : ""
 
             M3Button {

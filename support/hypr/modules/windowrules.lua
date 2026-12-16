@@ -35,7 +35,7 @@ hl.window_rule({
 
 hl.window_rule({
     name  = "float-lucid-settings",
-    match = { class = "org.quickshell", title = "Lucid Settings" },
+    match = { class = "org.quickshell", title = "Sáng Suốt" },
 
     float  = true,
     size   = "1180 800",

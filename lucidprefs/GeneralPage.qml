@@ -296,7 +296,7 @@ Column {
             title: I18n.tr("Icon theme")
             enabled: Prefs.desktopIcons
             disabledReason: I18n.tr("Turn on Show icons first.")
-            description: Prefs.envLegacyIcons ? I18n.tr("Folders, files and apps are drawn by your icon theme, ") + (Prefs.envIconTheme !== "" ? Prefs.envIconTheme.replace(/_/g, " ") : I18n.tr("the system's")) + I18n.tr(", the same set your apps use. Change it on the Environment page.") : I18n.tr("Folders, files and apps are drawn with Lucid's %1 icons, in your wallpaper's colours. Pick another set on the Environment page, or turn on legacy icons there to use your GTK theme.", LucidIcons.nameOf(Prefs.envIconSet))
+            description: Prefs.envLegacyIcons ? I18n.tr("Folders, files and apps are drawn by your icon theme, ") + (Prefs.envIconTheme !== "" ? Prefs.envIconTheme.replace(/_/g, " ") : I18n.tr("the system's")) + I18n.tr(", the same set your apps use. Change it on the Environment page.") : I18n.tr("Folders, files and apps are drawn with Sáng Suốt's %1 icons, in your wallpaper's colours. Pick another set on the Environment page, or turn on legacy icons there to use your GTK theme.", LucidIcons.nameOf(Prefs.envIconSet))
 
             M3Button {
                 text: I18n.tr("Environment")

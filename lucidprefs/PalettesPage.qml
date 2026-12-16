@@ -381,7 +381,7 @@ Column {
 
         SettingRow {
             title: I18n.tr("Import a scheme")
-            description: I18n.tr("From a colour-scheme repo, or a file you have. base16 and base24 YAML, name-keyed JSON (Catppuccin and friends) and palettes Lucid exported are read exactly; anything else gives up its hex codes, sorted by tone. A repo's wallpapers come along with it.")
+            description: I18n.tr("From a colour-scheme repo, or a file you have. base16 and base24 YAML, name-keyed JSON (Catppuccin and friends) and palettes Sáng Suốt exported are read exactly; anything else gives up its hex codes, sorted by tone. A repo's wallpapers come along with it.")
             showDivider: false
             stacked: true
 
@@ -602,7 +602,7 @@ Column {
 
         SettingRow {
             title: I18n.tr("Save the palette to a file")
-            description: I18n.tr("The palette on screen, draft included. A Lucid palette keeps every role and imports back exactly as it is; base16 YAML works with tinted-theming's tools and templates, and anything else that reads base16.")
+            description: I18n.tr("The palette on screen, draft included. A Sáng Suốt palette keeps every role and imports back exactly as it is; base16 YAML works with tinted-theming's tools and templates, and anything else that reads base16.")
             showDivider: false
             stacked: true
 
@@ -619,7 +619,7 @@ Column {
                         current: page.exportFormat
                         options: [{
                             "key": "lucid",
-                            "label": I18n.tr("Lucid palette")
+                            "label": I18n.tr("Sáng Suốt palette")
                         }, {
                             "key": "base16",
                             "label": I18n.tr("base16 YAML")

@@ -483,7 +483,7 @@ Item {
                         FilterChip {
                             required property string modelData
 
-                            label: modelData
+                            label: Keybinds.displayCategory(modelData)
                             selected: editor.category.trim() === modelData
                             onClicked: editor.category = modelData
                         }

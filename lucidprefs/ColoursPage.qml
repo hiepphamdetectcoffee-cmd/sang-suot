@@ -259,7 +259,7 @@ Column {
         id: catalogCard
 
         title: I18n.tr("ADD AN APP")
-        subtitle: I18n.tr("Installed applications Lucid has a template for that aren't wired up yet.")
+        subtitle: I18n.tr("Installed applications Sáng Suốt has a template for that aren't wired up yet.")
         visible: Templates.catalog.length > 0
 
         Repeater {
