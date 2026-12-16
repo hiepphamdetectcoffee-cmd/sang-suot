@@ -61,6 +61,15 @@ class Unwrapped(unittest.TestCase):
 
 
 class Locale(unittest.TestCase):
+    def test_default_hotspot_ssid_fits_wifi_limit(self):
+        source = read("lucidprefs/NetworkPage.qml")
+        name = re.search(r'property string hotspotSsid: I18n\.tr\("([^"]+)"\)', source).group(1)
+        self.assertLessEqual(len(name.encode("utf-8")), 32, "en")
+        for file in sorted(os.listdir(os.path.join(ROOT, "i18n"))):
+            if file.endswith(".json"):
+                ssid = json.loads(read(os.path.join("i18n", file)))[name] or name
+                self.assertLessEqual(len(ssid.encode("utf-8")), 32, file)
+
     def test_no_system_locale_left(self):
         left = []
         for d, _dirs, names in os.walk(ROOT):
