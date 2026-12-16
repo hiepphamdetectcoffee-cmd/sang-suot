@@ -269,7 +269,7 @@ Column {
                 case "lock readonly":
                     return I18n.tr("The login screen's folder for your account is not writable, so nothing can be sent. Run  sudo bash ~/lucid/support/sddm/install-theme.sh  to fix its permissions.");
                 case "lock notlucid":
-                    return I18n.tr("SDDM is using another theme. Lucid's login screen is the one that can wear this layout.");
+                    return I18n.tr("SDDM is using another theme. Sáng Suốt's login screen is the one that can wear this layout.");
                 case "lock notheme":
                     return I18n.tr("SDDM is not set up on this machine, so there is no login screen to send it to.");
                 }

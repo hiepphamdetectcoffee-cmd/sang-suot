@@ -2,7 +2,8 @@
 
 One file per language, `i18n/<code>.json`, keyed by the English text in the code.
 English has no file. A key whose value is `""` is not translated yet and shows
-in English.
+in English. Vietnamese (`vi.json`) is the default language and the fallback
+when automatic detection finds no supported language.
 
 ```json
 {
@@ -25,6 +26,6 @@ this folder.
 
 **Add a text in the code:** wrap it in `I18n.tr`, then
 `python3 support/i18n-check.py --lang es --write` adds the empty key to the
-catalogue; run it for every shipped language (es, ru, de, tr) and fill them
+catalogue; run it for every shipped language (de, es, ru, tr, vi) and fill them
 in. `--strict` fails on empty ones. `// i18n-skip` marks a string that is
 not text to read; `// i18n-dynamic` a first argument that is not a literal.

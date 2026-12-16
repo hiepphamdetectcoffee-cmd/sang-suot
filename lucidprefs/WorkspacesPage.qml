@@ -85,7 +85,7 @@ Column {
 
         SettingRow {
             title: I18n.tr("The keys are not set up")
-            warning: I18n.tr("These workspaces come with Lucid's Hyprland config, and yours does not load it. Run the installer with --with-hypr, or copy modules/specials.lua and the special workspace binds from Lucid's modules/binds.lua into your own.")
+            warning: I18n.tr("These workspaces come with Sáng Suốt's Hyprland config, and yours does not load it. Run the installer with --with-hypr, or copy modules/specials.lua and the special workspace binds from Sáng Suốt's modules/binds.lua into your own.")
             showDivider: false
         }
 
@@ -311,7 +311,7 @@ Column {
                 stacked: true
                 enabled: Specials.isOn(modelData)
                 disabledReason: I18n.tr("%1 is switched off above, so its key does nothing.", space.label)
-                description: apps.length > 0 ? "" : (space.own ? I18n.tr("Nothing yet. Add the apps its key should bring up.") : I18n.tr("None of the %1 Lucid knows are installed: %2.", page.kinds[modelData], page.known(modelData)))
+                description: apps.length > 0 ? "" : (space.own ? I18n.tr("Nothing yet. Add the apps its key should bring up.") : I18n.tr("None of the %1 Sáng Suốt knows are installed: %2.", page.kinds[modelData], page.known(modelData)))
 
                 Column {
                     width: parent.width

@@ -115,7 +115,7 @@ class DateFormats(unittest.TestCase):
                     used.update(re.findall(r'I18n\.tr\("((?:[^"\\]|\\.)*)"\)', line))
         formats = {k for k in used if re.fullmatch(r"[dMyHhmsztAPap :,./\-]+", k) and re.search(r"[dMyHhm]", k)}
         self.assertTrue(formats)
-        for code in ("es", "ru"):
+        for code in ("es", "ru", "vi"):
             cat = json.loads(read(f"i18n/{code}.json"))
             for k in sorted(formats):
                 v = cat.get(k, "")
@@ -215,7 +215,7 @@ class OwnApps(unittest.TestCase):
         table = self.table()
         for app, script in self.writers.items():
             if app == "org.quickshell":
-                name = re.search(r"(?m)^Name=(Lucid .*)$", read(script)).group(1)
+                name = re.search(r"(?m)^Name=(Sáng Suốt .*)$", read(script)).group(1)
             else:
                 name = re.search(r"(?m)^Name=(.*)$", read(script)).group(1)
             self.assertIn(name, table[app])
@@ -255,6 +255,11 @@ class LoginScreen(unittest.TestCase):
             self.assertIn(word, es["strings"])
         # only what the login screen says, not the whole shell
         self.assertNotIn("Lucid Settings", es["strings"])
+
+    def test_vietnamese_greeter_strings_are_generated(self):
+        vi = self.strings()["vi"]
+        self.assertEqual(vi["locale"], "vi_VN")
+        self.assertEqual(vi["strings"]["Password"], "Mật khẩu")
 
     def test_install_writes_the_table_and_the_rules(self):
         src = read("support/sddm/install-theme.sh")

@@ -352,7 +352,7 @@ PanelWindow {
                                     width: parent.width - Theme.dp(36)
 
                                     Text {
-                                        text: group.modelData
+                                        text: Keybinds.displayCategory(group.modelData)
                                         color: Theme.accent
                                         font.family: Theme.fontFamily
                                         font.pixelSize: Theme.fontTitleSm

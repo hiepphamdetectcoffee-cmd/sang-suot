@@ -380,7 +380,7 @@ QtObject {
     // says (Strings.js). the picked account's shell sends the language it
     // speaks (sync-sddm.sh --lock); an account that has not, the machine's
     readonly property string envCode: Core.envLocale("", "", Qt.locale().name)
-    readonly property string language: Core.resolve(Theme.lockValue("language") || "auto", root.envCode, Object.keys(Strings.catalogues))
+    readonly property string language: Core.resolve(Theme.lockValue("language") || Core.defaultLanguage, root.envCode, Object.keys(Strings.catalogues))
     readonly property var strings: root.language !== "en" && Strings.catalogues[root.language] ? Strings.catalogues[root.language].strings : ({})
     // dates and numbers, the way the shell's I18n.locale picks them
     readonly property var locale: Qt.locale(root.envCode !== "" && root.envCode.split("_")[0] === root.language.split("_")[0] ? root.envCode : (root.language === "en" ? "en_US" : ((Strings.catalogues[root.language] || {}).locale || root.language)))

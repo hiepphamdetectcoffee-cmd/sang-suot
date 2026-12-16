@@ -1,6 +1,7 @@
 [SddmGreeterTheme]
-Name=Lucid
-Description=Lucid's lock screen, as the login screen
+Name=Sáng Suốt
+Description=Use the Sáng Suốt lock screen as the login screen
+Description[vi]=Màn hình khóa Sáng Suốt dùng làm màn hình đăng nhập
 Author=Sn3akyy1
 License=MIT
 Type=sddm-theme

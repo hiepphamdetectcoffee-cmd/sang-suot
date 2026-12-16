@@ -29,7 +29,7 @@ ShellRoot {
     }, {
         "flag": "--no-look",
         "icon": "terminal",
-        "label": I18n.tr("The Lucid look"),
+        "label": I18n.tr("The Sáng Suốt look"),
         "sub": I18n.tr("kitty, starship, fastfetch, VSCode and GTK")
     }, {
         "flag": "--no-apps",
@@ -165,9 +165,10 @@ ShellRoot {
     // the run outlives the window, but a question from the installer waits for it
     function windowClosed() {
         if (Updates.installing) {
-            var body = "Open the installer again (./install.sh) to see it. If it asks something, it waits there for your answer.";
-            console.log("Lucid is still installing. " + body);
-            Quickshell.execDetached(["sh", "-c", "command -v notify-send >/dev/null && notify-send -a Lucid -i \"$1\" \"$2\" \"$3\"", "sh", Updates.iconPath, "Lucid is still installing", body]);
+            var body = I18n.tr("Open the installer again (./install.sh) to see it. If it asks something, it waits there for your answer.");
+            var title = I18n.tr("Sáng Suốt is still installing");
+            console.log(title + ". " + body);
+            Quickshell.execDetached(["sh", "-c", "command -v notify-send >/dev/null && notify-send -a 'Sáng Suốt' -i \"$1\" \"$2\" \"$3\"", "sh", Updates.iconPath, title, body]);
         }
         Qt.quit();
     }
@@ -207,7 +208,7 @@ ShellRoot {
     FloatingWindow {
         id: win
 
-        title: I18n.tr("Install Lucid")
+        title: I18n.tr("Install Sáng Suốt")
         // as tall as the choices, and as wide as a 16:9 picture that tall, up to the screen
         implicitHeight: welcome.implicitHeight + Theme.dp(64)
         implicitWidth: Math.min(side.width + Theme.dp(44) + Math.round((win.implicitHeight - Theme.dp(32) - tour.footHeight) * 16 / 9), (win.screen ? win.screen.width : 1920) - Theme.dp(80))
@@ -288,7 +289,7 @@ ShellRoot {
 
                     Text {
                         anchors.verticalCenter: parent.verticalCenter
-                        text: I18n.tr("Welcome to Lucid")
+                        text: I18n.tr("Welcome to Sáng Suốt")
                         color: Theme.text
                         font.family: Theme.fontFamily
                         font.pixelSize: Theme.fontHeadlineLg

@@ -74,7 +74,7 @@ BarPill {
             out.push({
             "kind": "screen",
             "title": I18n.tr("Screen"),
-            "apps": root.recording ? [I18n.tr("Lucid is recording")].concat(root.screenApps) : root.screenApps
+            "apps": root.recording ? [I18n.tr("Sáng Suốt is recording")].concat(root.screenApps) : root.screenApps
         });
 
         return out;
@@ -97,7 +97,7 @@ BarPill {
     // the microphone is its own
     function micLabel(stream) {
         if (/^input\.loopback/.test(stream.name || ""))
-            return root.recording ? I18n.tr("Lucid's recording") : I18n.tr("An audio loopback");
+            return root.recording ? I18n.tr("Sáng Suốt's recording") : I18n.tr("An audio loopback");
 
         return Audio.appLabel(stream);
     }
@@ -160,7 +160,7 @@ BarPill {
             for (const kind in now) {
                 const before = root.seen[kind] || [];
                 for (const app of now[kind]) {
-                    if (before.indexOf(app) !== -1 || app === I18n.tr("Lucid is recording") || app === I18n.tr("Lucid's recording"))
+                    if (before.indexOf(app) !== -1 || app === I18n.tr("Sáng Suốt is recording") || app === I18n.tr("Sáng Suốt's recording"))
                         continue;
 
                     root.toast.enqueue({

@@ -532,7 +532,7 @@ Column {
                     const n = I18n.trn("%1 event", "%1 events", st.count);
                     return st.at ? n + "  ·  " + I18n.tr("updated %1", new Date(st.at).toLocaleString(I18n.locale, Locale.ShortFormat)) : n;
                 }
-                warning: feedRow.st && !feedRow.st.ok ? I18n.tr("Lucid could not fetch this calendar: %1", feedRow.st.error) : ""
+                warning: feedRow.st && !feedRow.st.ok ? I18n.tr("Sáng Suốt could not fetch this calendar: %1", feedRow.st.error) : ""
 
                 M3IconButton {
                     iconPath: "delete"
@@ -547,7 +547,7 @@ Column {
         SettingRow {
             title: I18n.tr("Subscribe to a calendar")
             description: I18n.tr("Paste a calendar's private iCal link. Its events join your reminders in the bar, the clock, the lock screen and the widgets.")
-            warning: feedsCard.bad ? I18n.tr("That is not a web link. Calendar links start with https:// or webcal://.") : I18n.tr("Anyone with this link can read the calendar. Lucid keeps it with your reminders, not in prefs.json.")
+            warning: feedsCard.bad ? I18n.tr("That is not a web link. Calendar links start with https:// or webcal://.") : I18n.tr("Anyone with this link can read the calendar. Sáng Suốt keeps it with your reminders, not in prefs.json.")
             stacked: true
 
             Row {
@@ -635,7 +635,7 @@ Column {
         SettingRow {
             visible: Agenda.feeds.length > 0
             title: I18n.tr("Updates every 30 minutes")
-            description: I18n.tr("Lucid only reads the events, so change them in the calendar they come from. While you are offline, it keeps showing the events it last fetched.")
+            description: I18n.tr("Sáng Suốt only reads the events, so change them in the calendar they come from. While you are offline, it keeps showing the events it last fetched.")
 
             M3Button {
                 text: Agenda.feedsBusy ? I18n.tr("Fetching…") : I18n.tr("Refresh")
@@ -654,7 +654,7 @@ Column {
         SettingRow {
             title: I18n.tr("Sound when time is up")
             resetKey: "timerSound"
-            description: I18n.tr("Plays Lucid's alarm alongside the notification, whatever the system sound settings say.")
+            description: I18n.tr("Plays Sáng Suốt's alarm alongside the notification, whatever the system sound settings say.")
 
             Row {
                 spacing: Theme.dp(4)

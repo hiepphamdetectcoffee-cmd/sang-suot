@@ -212,7 +212,7 @@ PanelWindow {
                 LText {
                     width: parent.width
                     role: "headlineSmall"
-                    text: I18n.tr("Lucid v%1%2", notes.version, (notes.name !== "" ? " · " + notes.name : ""))
+                    text: I18n.tr("Sáng Suốt v%1%2", notes.version, (notes.name !== "" ? " · " + notes.name : ""))
                     elide: Text.ElideRight
                 }
 

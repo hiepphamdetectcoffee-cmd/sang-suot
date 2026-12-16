@@ -46,7 +46,7 @@ Item {
             role: "bodyLarge"
             color: Theme.subtext
             wrapMode: Text.Wrap
-            text: page.missing ? I18n.tr("It is what lets this computer talk to printers. Lucid installs it and asks for your password.") : (page.app.trouble !== "" ? I18n.tr("The print service (CUPS) is not running on this computer.") : I18n.tr("Plug one in by USB or switch it on in your network, and add it here."))
+            text: page.missing ? I18n.tr("It is what lets this computer talk to printers. Sáng Suốt installs it and asks for your password.") : (page.app.trouble !== "" ? I18n.tr("The print service (CUPS) is not running on this computer.") : I18n.tr("Plug one in by USB or switch it on in your network, and add it here."))
         }
 
         Row {

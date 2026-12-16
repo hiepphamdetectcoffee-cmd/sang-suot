@@ -62,6 +62,17 @@ TestCase {
         compare(Core.envLocale("", "", "POSIX"), "");
     }
 
+    function test_resolve_vietnamese() {
+        var catalogues = ["es", "vi"];
+        compare(Core.resolve(Core.defaultLanguage, "en_US", catalogues), "vi");
+        compare(Core.resolve("auto", "fr_FR", catalogues), "vi");
+        compare(Core.resolve("auto", "", catalogues), "vi");
+        compare(Core.resolve("auto", "vi_VN", catalogues), "vi");
+        compare(Core.resolve("auto", "es_MX", catalogues), "es");
+        compare(Core.resolve("auto", "en_US", catalogues), "en");
+        compare(Core.resolve("en", "vi_VN", catalogues), "en");
+    }
+
     function test_candidates() {
         compare(Core.candidates("es_MX"), ["es_MX", "es"]);
         compare(Core.candidates("es"), ["es"]);

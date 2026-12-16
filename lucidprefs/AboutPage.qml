@@ -84,7 +84,7 @@ Column {
                 if (Updates.restartPending)
                     return I18n.tr("Restart to finish");
 
-                return Updates.available ? I18n.tr("Lucid v%1 is out", Updates.latest) : I18n.tr("Version %1", Updates.currentLabel);
+                return Updates.available ? I18n.tr("Sáng Suốt v%1 is out", Updates.latest) : I18n.tr("Version %1", Updates.currentLabel);
             }
             description: Updates.status
             stacked: true
@@ -146,7 +146,7 @@ Column {
         SettingRow {
             title: I18n.tr("Check for updates")
             resetKey: "updateCheck"
-            description: I18n.tr("Once a day Lucid asks GitHub for the newest release, and tells you once when there is one. The request carries nothing about you or this machine.")
+            description: I18n.tr("Once a day Sáng Suốt asks GitHub for the newest release, and tells you once when there is one. The request carries nothing about you or this machine.")
 
             M3Switch {
                 checked: Prefs.updateCheck

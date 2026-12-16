@@ -541,7 +541,7 @@ SettingCard {
         visible: card.moduleId === "system"
         title: I18n.tr("Your own tiles")
         resetKey: "systemOwnTiles"
-        description: I18n.tr("Tiles that run commands of yours, for what Lucid has no tile for: a VPN, a server, a script. With only the first command a tap runs it; give one to turn it off too and it is a switch, kept right by the check when something else changes it. They run through bash, so pipes and && work. A new one goes onto the panel with the small tiles, and the shelf above holds it when it is off.")
+        description: I18n.tr("Tiles that run commands of yours, for what Sáng Suốt has no tile for: a VPN, a server, a script. With only the first command a tap runs it; give one to turn it off too and it is a switch, kept right by the check when something else changes it. They run through bash, so pipes and && work. A new one goes onto the panel with the small tiles, and the shelf above holds it when it is off.")
         stacked: true
         showDivider: false
 
@@ -612,13 +612,13 @@ SettingCard {
         visible: card.moduleId === "system"
         title: I18n.tr("Game mode: turn on")
         resetKey: "gameModeOnCmd"
-        description: I18n.tr("Left empty, with the command below, game mode is Lucid's own: animations, blur, shadows, rounded corners and gaps go off, and come back as they were. Or give a shell command of your own for the Game mode tile (add it from the shelf in the System module's layout); it runs through bash, so pipes and && work.")
+        description: I18n.tr("Left empty, with the command below, game mode is Sáng Suốt's own: animations, blur, shadows, rounded corners and gaps go off, and come back as they were. Or give a shell command of your own for the Game mode tile (add it from the shelf in the System module's layout); it runs through bash, so pipes and && work.")
         stacked: true
         showDivider: false
 
         M3TextField {
             width: parent.width
-            placeholder: I18n.tr("Lucid's own, or e.g. sudo -n g15-gamemode on")
+            placeholder: I18n.tr("Sáng Suốt's own, or e.g. sudo -n g15-gamemode on")
             text: Prefs.gameModeOnCmd
             onAccepted: (v) => {
                 return Prefs.gameModeOnCmd = v;
@@ -631,13 +631,13 @@ SettingCard {
         visible: card.moduleId === "system"
         title: I18n.tr("Game mode: turn off")
         resetKey: "gameModeOffCmd"
-        description: I18n.tr("The command that switches your own game mode off again. Leave both empty for Lucid's.")
+        description: I18n.tr("The command that switches your own game mode off again. Leave both empty for Sáng Suốt's.")
         stacked: true
         showDivider: false
 
         M3TextField {
             width: parent.width
-            placeholder: I18n.tr("Lucid's own, or e.g. sudo -n g15-gamemode off")
+            placeholder: I18n.tr("Sáng Suốt's own, or e.g. sudo -n g15-gamemode off")
             text: Prefs.gameModeOffCmd
             onAccepted: (v) => {
                 return Prefs.gameModeOffCmd = v;
@@ -650,7 +650,7 @@ SettingCard {
         visible: card.moduleId === "system"
         title: I18n.tr("Game mode: status check")
         resetKey: "gameModeStatusCmd"
-        description: I18n.tr("Optional, and not needed for Lucid's own. Exits 0 while your game mode is on, so the toggle stays right when something else (a keybind, a script) changes it. Checked whenever the panel opens.")
+        description: I18n.tr("Optional, and not needed for Sáng Suốt's own. Exits 0 while your game mode is on, so the toggle stays right when something else (a keybind, a script) changes it. Checked whenever the panel opens.")
         showDivider: false
         stacked: true
 
@@ -670,7 +670,7 @@ SettingCard {
         visible: card.moduleId === "tray"
         title: I18n.tr("Icon colours")
         resetKey: "trayIconColor"
-        description: I18n.tr("As each app draws them, or in the shell's colours: grey from the text, or one of the palette's colours. Their light and shade stay either way. An app Lucid has its own icon for shows that instead, unless legacy icons are on.")
+        description: I18n.tr("As each app draws them, or in the shell's colours: grey from the text, or one of the palette's colours. Their light and shade stay either way. An app Sáng Suốt has its own icon for shows that instead, unless legacy icons are on.")
         stacked: true
         showDivider: false
 
@@ -863,7 +863,7 @@ SettingCard {
         visible: card.moduleId === "privacy"
         title: I18n.tr("Tell me when something starts")
         resetKey: "privacyToast"
-        description: I18n.tr("A toast names the app the moment it starts using the microphone, the camera or the screen. Lucid's own recording, which you start yourself, is left out.")
+        description: I18n.tr("A toast names the app the moment it starts using the microphone, the camera or the screen. Sáng Suốt's own recording, which you start yourself, is left out.")
         showDivider: false
 
         M3Switch {

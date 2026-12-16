@@ -44,7 +44,7 @@ Column {
 
         SettingRow {
             title: I18n.tr("Per-app glass is not set up")
-            warning: I18n.tr("The window rules come with Lucid's Hyprland config, and yours does not load it. Run the installer with --with-hypr, or copy modules/glass.lua into your own and require it. The slider below still works: it is the shell's own surfaces and kitty.")
+            warning: I18n.tr("The window rules come with Sáng Suốt's Hyprland config, and yours does not load it. Run the installer with --with-hypr, or copy modules/glass.lua into your own and require it. The slider below still works: it is the shell's own surfaces and kitty.")
             showDivider: false
         }
 
@@ -155,7 +155,7 @@ Column {
             resetAction: Prefs.resetGlassToken
             resetVisible: Prefs.isModified("glassApps") || Prefs.isModified("glassValues")
             resetTitle: I18n.tr("Apps under glass")
-            description: Glass.installed.length > 0 ? "" : I18n.tr("None of the applications Lucid recognises are installed. Anything you have open can still be added below.")
+            description: Glass.installed.length > 0 ? "" : I18n.tr("None of the applications Sáng Suốt recognises are installed. Anything you have open can still be added below.")
             stacked: Glass.installed.length > 0
 
             Column {

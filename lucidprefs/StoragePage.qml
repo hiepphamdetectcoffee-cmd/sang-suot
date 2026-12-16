@@ -906,7 +906,7 @@ Column {
         SettingRow {
             title: I18n.tr("Empty the trash by itself")
             resetKey: "storageTrashDays"
-            description: I18n.tr("Deletes what has been in the trash longer than this. Lucid checks when it starts and every six hours.")
+            description: I18n.tr("Deletes what has been in the trash longer than this. Sáng Suốt checks when it starts and every six hours.")
             stacked: true
 
             M3Chips {

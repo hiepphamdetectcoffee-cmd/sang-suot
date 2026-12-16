@@ -57,7 +57,9 @@ install_entry() {
 Type=Application
 Name=Lens
 GenericName=Image Viewer
+GenericName[vi]=Trình xem ảnh
 Comment=View, slide through and edit your pictures and videos
+Comment[vi]=Xem, lướt và chỉnh sửa ảnh, video
 Exec="$here/lens" %U
 Icon=$here/lens.svg
 Terminal=false

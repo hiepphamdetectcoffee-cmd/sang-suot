@@ -70,8 +70,9 @@ function candidates(code) {
     return base === code ? [code] : [code, base];
 }
 
-// pref "auto" follows the environment; English needs no catalogue, so it is
-// what is left when none of the candidates exists
+var defaultLanguage = "vi";
+
+// pref "auto" follows the environment; English needs no catalogue.
 function resolve(pref, envCode, available) {
     var want = pref === "auto" ? envCode : pref;
     var c = candidates(want);
@@ -79,5 +80,5 @@ function resolve(pref, envCode, available) {
         if (c[i] === "en" || available.indexOf(c[i]) >= 0)
             return c[i];
     }
-    return "en";
+    return available.indexOf(defaultLanguage) >= 0 ? defaultLanguage : "en";
 }

@@ -31,7 +31,7 @@ Column {
 
         SettingRow {
             title: I18n.tr("Not set up")
-            warning: I18n.tr("This page writes ~/.config/hypr/lucid-settings.lua, and your Hyprland config does not read it. Run the installer with --with-hypr, or copy Lucid's modules/settings.lua into ~/.config/hypr/modules/ and add require(\"modules.settings\") to hyprland.lua, before anything of your own.")
+            warning: I18n.tr("This page writes ~/.config/hypr/lucid-settings.lua, and your Hyprland config does not read it. Run the installer with --with-hypr, or copy Sáng Suốt's modules/settings.lua into ~/.config/hypr/modules/ and add require(\"modules.settings\") to hyprland.lua, before anything of your own.")
             showDivider: false
         }
 

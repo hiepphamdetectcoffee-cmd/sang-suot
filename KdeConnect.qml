@@ -400,7 +400,7 @@ Singleton {
         }
 
         function ping(id: string): void {
-            root.ping(id, I18n.tr("Ping from Lucid"));
+            root.ping(id, I18n.tr("Ping from Sáng Suốt"));
         }
 
         function clipboard(id: string): void {

@@ -38,8 +38,9 @@ Singleton {
             "View, slide through and edit your pictures and videos": I18n.tr("View, slide through and edit your pictures and videos")
         },
         "org.quickshell": {
-            "Lucid Settings": I18n.tr("Lucid Settings"),
-            "Change how Lucid looks and works": I18n.tr("Change how Lucid looks and works")
+            "Sáng Suốt": I18n.tr("Sáng Suốt Settings"),
+            "Sáng Suốt Settings": I18n.tr("Sáng Suốt Settings"),
+            "Change how Sáng Suốt looks and works": I18n.tr("Change how Sáng Suốt looks and works")
         },
         "files": {
             "Files": I18n.tr("Files")

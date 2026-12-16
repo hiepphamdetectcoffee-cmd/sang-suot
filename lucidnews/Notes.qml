@@ -47,7 +47,7 @@ QtObject {
                 },
                 {
                     "src": "assets/print-test-page.webp",
-                    "alt": I18n.tr("Lucid's own test page: the logo, Your printer works, swatches of the inks and the theme's colours, a sweep of every hue, greys in tenths, fine lines and text sizes, and the printer, driver, connection and paper it printed on"),
+                    "alt": I18n.tr("Sáng Suốt's own test page: the logo, Your printer works, swatches of the inks and the theme's colours, a sweep of every hue, greys in tenths, fine lines and text sizes, and the printer, driver, connection and paper it printed on"),
                     "across": 2,
                     "share": 0.5163
                 },

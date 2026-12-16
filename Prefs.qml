@@ -1008,7 +1008,7 @@ Singleton {
         "style": "startModuleStyle",
         "styles": [
             {"key": "grid", "name": I18n.tr("Launcher"), "blurb": I18n.tr("The dock's launcher button, its squares rounding while the launcher is open")},
-            {"key": "logo", "name": I18n.tr("Logo"), "blurb": I18n.tr("Lucid's mark, as at the top of the launcher")},
+            {"key": "logo", "name": I18n.tr("Logo"), "blurb": I18n.tr("Sáng Suốt's mark, as at the top of the launcher")},
             {"key": "distro", "name": I18n.tr("Distro"), "blurb": I18n.tr("Your distribution's logo, in the accent")},
             {"key": "avatar", "name": I18n.tr("Avatar"), "blurb": I18n.tr("Your profile picture")},
             {"key": "label", "name": I18n.tr("Label"), "blurb": I18n.tr("The word Start on a chip in the accent")}
@@ -1617,7 +1617,7 @@ Singleton {
         { "key": "idle", "icon": "bedtime", "keys": "sleep suspend lock dim screen off hypridle caffeine aod always on display ambient", "group": I18n.tr("System"), "label": I18n.tr("Idle"), "title": I18n.tr("Idle and Sleep"), "blurb": I18n.tr("What happens when you walk away: dimming, locking, screen off and suspend"), "toggle": "idleEnabled" },
         { "key": "datetime", "icon": "schedule", "keys": "clock time zone location 24 hour seconds week monday sunday units metric imperial celsius fahrenheit temperature wind mph timer pomodoro focus break alarm world", "group": I18n.tr("System"), "label": I18n.tr("Date & Time"), "title": I18n.tr("Date and Time"), "blurb": I18n.tr("Where you are, the clock, and its timers") },
         { "key": "storage", "icon": "hard_drive", "keys": "disk space storage usage free full clean cleanup cache trash duplicates large files drives ssd health smart trim mount", "group": I18n.tr("System"), "label": I18n.tr("Storage"), "title": I18n.tr("Storage"), "blurb": I18n.tr("What fills your drives, what could go, and the drives themselves") },
-        { "key": "about", "icon": "info", "keys": "version update upgrade install release beta restart lucid", "group": I18n.tr("System"), "label": I18n.tr("About"), "title": I18n.tr("About"), "blurb": I18n.tr("Lucid") },
+        { "key": "about", "icon": "info", "keys": "version update upgrade install release beta restart lucid", "group": I18n.tr("System"), "label": I18n.tr("About"), "title": I18n.tr("About"), "blurb": I18n.tr("Sáng Suốt") },
         { "key": "systeminfo", "icon": "computer", "keys": "system about device hardware software os operating kernel architecture cpu processor gpu graphics memory ram storage disk packages uptime host hostname session desktop compositor quickshell", "group": I18n.tr("System"), "label": I18n.tr("About system"), "title": I18n.tr("About system"), "blurb": I18n.tr("Hardware, operating system and session details") }
     ]
 
@@ -1716,7 +1716,7 @@ Singleton {
         "fontFamily": "Google Sans",
         "fontScale": 1,
         "uiScale": 1,
-        "language": "auto",
+        "language": "vi",
         "cornerScale": 1,
         "shellGap": 0,
         "wallpaperFolder": "",
@@ -2506,7 +2506,7 @@ Singleton {
             property string fontFamily: "Google Sans"
             property real fontScale: 1
             property real uiScale: 1
-            property string language: "auto"
+            property string language: "vi"
             property real cornerScale: 1
             property int shellGap: 0
             property string wallpaperFolder: ""

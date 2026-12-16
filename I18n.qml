@@ -12,7 +12,7 @@ Singleton {
     id: root
 
     readonly property string envCode: Core.envLocale(Quickshell.env("LC_ALL") || "", Quickshell.env("LC_MESSAGES") || "", Quickshell.env("LANG") || "")
-    readonly property string pref: Prefs.language || "auto"
+    readonly property string pref: Prefs.language || Core.defaultLanguage
     // [{ code, name, locale }] read from the catalogues' _meta, English first
     property var catalogues: []
     readonly property var available: root.catalogues.map((c) => {

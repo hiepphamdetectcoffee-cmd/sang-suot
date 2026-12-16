@@ -37,7 +37,7 @@ Item {
         x: page.edge
         width: parent.width - page.edge * 2
         title: I18n.tr("Settings")
-        subtitle: I18n.tr("The time format and the week are shared with Lucid's settings")
+        subtitle: I18n.tr("The time format and the week are shared with Sáng Suốt's settings")
     }
 
     Scroller {
@@ -270,7 +270,7 @@ Item {
                 first: true
                 last: true
                 title: I18n.tr("Clock keeps time in the shell")
-                note: I18n.tr("Alarms, timers, the stopwatch and reminders all run in Lucid itself, so they ring with this window closed, and the bar's clock shows them too.")
+                note: I18n.tr("Alarms, timers, the stopwatch and reminders all run in Sáng Suốt itself, so they ring with this window closed, and the bar's clock shows them too.")
                 stacked: true
 
                 Grid {

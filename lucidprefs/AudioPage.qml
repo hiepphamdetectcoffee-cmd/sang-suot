@@ -605,7 +605,7 @@ Column {
         SettingRow {
             title: I18n.tr("Play system sounds")
             resetKey: "sysSounds"
-            description: I18n.tr("Lucid's own set, made for it. The notification sound and the timer's alarm have switches of their own.")
+            description: I18n.tr("Sáng Suốt's own set, made for it. The notification sound and the timer's alarm have switches of their own.")
 
             M3Switch {
                 checked: Prefs.sysSounds

@@ -89,7 +89,7 @@ Column {
 
         SettingRow {
             title: I18n.tr("Nothing here will be applied")
-            warning: I18n.tr("Display rules come from Lucid's Hyprland config, and yours does not load them. Run the installer with --with-hypr, or copy modules/monitors.lua from Lucid into your own hypr config. Everything below still records what you pick.")
+            warning: I18n.tr("Display rules come from Sáng Suốt's Hyprland config, and yours does not load them. Run the installer with --with-hypr, or copy modules/monitors.lua from Sáng Suốt into your own hypr config. Everything below still records what you pick.")
             showDivider: false
         }
 

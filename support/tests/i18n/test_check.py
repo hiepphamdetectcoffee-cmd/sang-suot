@@ -9,6 +9,7 @@ import tempfile
 import unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
 spec = importlib.util.spec_from_file_location("i18n_check", os.path.join(HERE, "..", "..", "i18n-check.py"))
 check = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(check)
@@ -42,6 +43,14 @@ class Tree:
 
 
 class CheckTest(unittest.TestCase):
+    def test_vietnamese_covers_every_english_source_string(self):
+        keys, _ = check.scan(ROOT)
+        with open(os.path.join(ROOT, "i18n", "vi.json"), encoding="utf-8") as f:
+            cat = json.load(f)
+
+        self.assertEqual(cat["_meta"], {"name": "Tiếng Việt", "locale": "vi_VN"})
+        self.assertEqual(check.compare(keys, cat, "vi"), ([], [], []))
+
     def test_extracts_and_reports_missing(self):
         rc, out = Tree({"a.qml": 'Text { text: I18n.tr("Battery") }\n'}).run()
         self.assertEqual(rc, 1)

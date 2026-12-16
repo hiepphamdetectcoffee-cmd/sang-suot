@@ -230,6 +230,10 @@ Singleton {
         return b && b.category ? b.category : "Other";
     }
 
+    function displayCategory(category) {
+        return category === "Lucid" ? I18n.tr("Sáng Suốt") : I18n.tr(category); // i18n-dynamic
+    }
+
     function find(id) {
         for (var i = 0; i < root.binds.length; i++) {
             if (root.binds[i].id === id)
@@ -325,7 +329,8 @@ Singleton {
         if (!b)
             return "";
 
-        return String(b.desc || root.summary(b)).replace(/\{n\}/g, "1–10");
+        var desc = b.desc === "Lucid Settings" ? I18n.tr("Sáng Suốt Settings") : I18n.tr(b.desc || ""); // i18n-dynamic
+        return String(desc || root.summary(b)).replace(/\{n\}/g, "1–10");
     }
 
     // every word has to turn up somewhere: description, category, keys or action
@@ -333,11 +338,37 @@ Singleton {
         if (q === "")
             return true;
 
-        var hay = [b.desc, b.category, b.keys, root.tokens(b.keys).join(" "), b.cmd, b.lua].join("\n").toLowerCase();
+        var hay = [b.desc, root.displayDesc(b), b.category, root.displayCategory(root.categoryOf(b)), b.keys, root.tokens(b.keys).join(" "), b.cmd, b.lua].join("\n").toLowerCase();
         return q.split(/\s+/).every((w) => {
             return hay.indexOf(w) !== -1;
         });
     }
+
+    // The default keybinds live in support/hypr/keybinds.json; expose their labels to the catalogue extractor.
+    readonly property var shippedLabels: [
+        I18n.tr("App launcher (tap Super)"), I18n.tr("Command launcher"), I18n.tr("Wallpaper picker"),
+        I18n.tr("Theme picker"), I18n.tr("Clipboard history"), I18n.tr("Emoji picker"),
+        I18n.tr("On-screen keyboard"), I18n.tr("Show keybinds"), I18n.tr("Workspace overview"),
+        I18n.tr("Session screen: lock, sleep, log out, restart, shut down"),
+        I18n.tr("Window switcher, every workspace"), I18n.tr("Window switcher, stepping back"),
+        I18n.tr("Close window"), I18n.tr("Exit Hyprland"), I18n.tr("File manager"),
+        I18n.tr("Toggle floating"), I18n.tr("Toggle fullscreen"), I18n.tr("Toggle split direction"),
+        I18n.tr("Focus left"), I18n.tr("Focus right"), I18n.tr("Focus up"), I18n.tr("Focus down"),
+        I18n.tr("Workspace {n}"), I18n.tr("Move window to workspace {n}"),
+        I18n.tr("Scratchpad, or put away the open special workspace"),
+        I18n.tr("Stash the focused window, or bring it back"),
+        I18n.tr("Music workspace"), I18n.tr("Comms workspace"), I18n.tr("To-do workspace"),
+        I18n.tr("System monitor workspace"), I18n.tr("Next workspace (scroll)"), I18n.tr("Previous workspace (scroll)"),
+        I18n.tr("Move window (drag)"), I18n.tr("Resize window (drag)"),
+        I18n.tr("Mute"), I18n.tr("Volume down"), I18n.tr("Volume up"), I18n.tr("Mute microphone"),
+        I18n.tr("Brightness down"), I18n.tr("Brightness up"), I18n.tr("Toggle all radios"),
+        I18n.tr("Terminal"), I18n.tr("Lock screen"), I18n.tr("Calculator"),
+        I18n.tr("Next track"), I18n.tr("Play / pause"), I18n.tr("Previous track"),
+        I18n.tr("Region screenshot"), I18n.tr("Full screenshot"), I18n.tr("Copy text from a region (OCR)"),
+        I18n.tr("Pick a colour from the screen"), I18n.tr("Reload Hyprland and the shell"),
+        I18n.tr("Apps"), I18n.tr("Function keys"), I18n.tr("Media keys"), I18n.tr("Screenshots"),
+        I18n.tr("Windows"), I18n.tr("Workspaces"), I18n.tr("Other")
+    ]
 
     // known fields in a fixed order and empty ones left out, so the file diffs
     // cleanly; anything else a hand edit added rides along at the end

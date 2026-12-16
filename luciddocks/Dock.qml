@@ -914,7 +914,7 @@ PanelWindow {
     }, {
         "id": "settings",
         "name": I18n.tr("Settings"),
-        "desc": I18n.tr("Open Lucid's settings"),
+        "desc": I18n.tr("Open Sáng Suốt's settings"),
         "glyph": DockIcons.settings
     }]
     readonly property var searchEngines: ({

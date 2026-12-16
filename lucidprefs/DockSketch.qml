@@ -78,7 +78,7 @@ Item {
             out.push({
                 "appId": t.appId,
                 "iconName": own ? Quickshell.shellDir + "/lucidprefs/settings.svg" : (entry ? entry.icon : t.appId),
-                "name": own ? I18n.tr("Lucid Settings") : (entry ? entry.name : t.appId),
+                "name": own ? I18n.tr("Sáng Suốt Settings") : (entry ? entry.name : t.appId),
                 "running": true,
                 "focused": sketch.open[id] === true
             });

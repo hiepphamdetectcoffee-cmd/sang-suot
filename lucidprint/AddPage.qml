@@ -229,7 +229,7 @@ Item {
                                     role: "bodyLarge"
                                     color: Theme.subtext
                                     wrapMode: Text.Wrap
-                                    text: dev.needsDriver ? I18n.tr("The driver turns what you print into this printer's own language. Lucid installs the right one (Gutenprint); it asks for your password to do it.") : (dev.modelData.driverless ? I18n.tr("It speaks the common printing language, so it works as it is.") : dev.modelData.drivers[0].label)
+                                    text: dev.needsDriver ? I18n.tr("The driver turns what you print into this printer's own language. Sáng Suốt installs the right one (Gutenprint); it asks for your password to do it.") : (dev.modelData.driverless ? I18n.tr("It speaks the common printing language, so it works as it is.") : dev.modelData.drivers[0].label)
                                 }
 
                             }

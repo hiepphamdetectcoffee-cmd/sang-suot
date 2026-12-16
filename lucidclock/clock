@@ -38,8 +38,11 @@ install_entry() {
 [Desktop Entry]
 Type=Application
 Name=Clock
+Name[vi]=Đồng hồ
 GenericName=Clock
+GenericName[vi]=Đồng hồ
 Comment=Alarms, the time around the world, timers, a stopwatch, focus sessions and reminders
+Comment[vi]=Báo thức, giờ thế giới, hẹn giờ, bấm giờ, phiên tập trung và lời nhắc
 Exec="$here/clock"
 Icon=$here/clock.svg
 Terminal=false
@@ -51,18 +54,22 @@ Actions=alarms;timer;stopwatch;reminders;
 
 [Desktop Action alarms]
 Name=Alarms
+Name[vi]=Báo thức
 Exec="$here/clock" alarms
 
 [Desktop Action timer]
 Name=Timer
+Name[vi]=Hẹn giờ
 Exec="$here/clock" timer
 
 [Desktop Action stopwatch]
 Name=Stopwatch
+Name[vi]=Đồng hồ bấm giờ
 Exec="$here/clock" stopwatch
 
 [Desktop Action reminders]
 Name=Reminders
+Name[vi]=Lời nhắc
 Exec="$here/clock" reminders
 DESKTOP
     update-desktop-database -q "$apps" 2>/dev/null || true

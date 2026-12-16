@@ -91,7 +91,7 @@ Column {
 
         SettingRow {
             title: I18n.tr("Export the template")
-            description: I18n.tr("Every text in Lucid with an empty translation, saved to your home folder as lucid-template.json. Fill it in, give it a name and a locale in _meta, and import it here.")
+            description: I18n.tr("Every text in Sáng Suốt with an empty translation, saved to your home folder as lucid-template.json. Fill it in, give it a name and a locale in _meta, and import it here.")
 
             M3Button {
                 text: I18n.tr("Export")

@@ -537,7 +537,7 @@ FloatingWindow {
                         width: parent.width
                         horizontalAlignment: Text.AlignHCenter
                         role: "titleLarge"
-                        text: I18n.tr("Waiting for Lucid")
+                        text: I18n.tr("Waiting for Sáng Suốt")
                     }
 
                     LText {

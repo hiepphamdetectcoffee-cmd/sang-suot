@@ -528,8 +528,10 @@ if [[ -f "$SHELL_DIR/lucidprefs/settings.svg" ]]; then
     cat > "$APPS_DIR/org.quickshell.desktop" <<EOF
 [Desktop Entry]
 Type=Application
-Name=Lucid Settings
-Comment=Change how Lucid looks and works
+Name=Sáng Suốt Settings
+Name[vi]=Cài đặt Sáng Suốt
+Comment=Change how Sáng Suốt looks and works
+Comment[vi]=Thay đổi giao diện và cách hoạt động của Sáng Suốt
 Exec=qs ipc call settings open
 Icon=$SHELL_DIR/lucidprefs/settings.svg
 Terminal=false

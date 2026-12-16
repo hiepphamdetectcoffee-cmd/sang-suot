@@ -123,7 +123,7 @@ Scope {
         };
         app.call("test", {
             "printer": p.name,
-            "title": I18n.tr("Lucid test page"),
+            "title": I18n.tr("Sáng Suốt test page"),
             "paper": papers[p.media] || p.media,
             "when": Qt.formatDateTime(new Date(), I18n.locale.dateTimeFormat(Locale.ShortFormat)),
             "theme": [[Theme.primary.toString(), I18n.tr("Primary")], [Theme.secondary.toString(), I18n.tr("Secondary")], [Theme.tertiary.toString(), I18n.tr("Tertiary")], [Theme.primaryContainer.toString(), I18n.tr("Container")], [Theme.error.toString(), I18n.tr("Error")]],
@@ -141,7 +141,7 @@ Scope {
                 "driver": I18n.tr("Driver"),
                 "connection": I18n.tr("Connection"),
                 "paper": I18n.tr("Paper"),
-                "made": I18n.tr("Made with Lucid"),
+                "made": I18n.tr("Made with Sáng Suốt"),
                 "cyan": I18n.tr("Cyan"),
                 "magenta": I18n.tr("Magenta"),
                 "yellow": I18n.tr("Yellow"),

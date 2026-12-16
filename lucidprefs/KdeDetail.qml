@@ -289,7 +289,7 @@ Column {
                     variant: "text"
                     visible: detail.has("kdeconnect_ping")
                     text: I18n.tr("Ping")
-                    onClicked: KdeConnect.ping(detail.dev.id, I18n.tr("Hello from Lucid"))
+                    onClicked: KdeConnect.ping(detail.dev.id, I18n.tr("Hello from Sáng Suốt"))
                 }
 
             }
