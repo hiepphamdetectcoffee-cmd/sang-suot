@@ -134,7 +134,7 @@ Sáng Suốt needs **Arch Linux** and **Hyprland 0.55 or newer** (the installer 
 Hyprland if it is missing), and installs to `~/.config/quickshell`:
 
 ```sh
-git clone URL_KHO_SANG_SUOT sang-suot
+git clone https://github.com/hiepphamdetectcoffee-cmd/sang-suot sang-suot
 cd sang-suot
 ./install.sh
 ```
@@ -223,7 +223,7 @@ git pull
 <br>
 
 Once a day Sáng Suốt asks GitHub's public API for the newest release, a plain
-`curl` for `api.github.com/repos/Sn3akyy1/lucid/releases/latest` that carries
+`curl` for `api.github.com/repos/hiepphamdetectcoffee-cmd/sang-suot/releases/latest` that carries
 nothing about you, and posts one notification per version. *Settings → About*
 shows what it found and turns it off.
 
@@ -233,7 +233,7 @@ qs ipc call updates check    # ask now
 qs ipc call updates update   # install the new release (warning first)
 ```
 
-Older versions stay on the [releases page](https://github.com/Sn3akyy1/lucid/releases)
+Pre-fork Lucid versions stay on the [upstream releases page](https://github.com/Sn3akyy1/lucid/releases)
 and as tags: `git clone --branch v1.20.1 https://github.com/Sn3akyy1/lucid.git`.
 
 </details>
