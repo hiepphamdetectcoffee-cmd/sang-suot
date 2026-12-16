@@ -271,6 +271,7 @@ Singleton {
 
     function save() {
         stateFile.setText(JSON.stringify({
+            "repo": root.repo,
             "checkedAt": root.checkedAt,
             "latest": root.latest,
             "tag": root.latestTag,
@@ -285,6 +286,16 @@ Singleton {
             "runClosed": root.runClosed,
             "remindAt": root.remindAt
         }));
+    }
+
+    function noRelease() {
+        root.latest = "";
+        root.latestTag = "";
+        root.latestName = "";
+        root.latestUrl = root.releasesUrl;
+        root.problem = "norelease";
+        root.checkedAt = Date.now();
+        root.save();
     }
 
     // --- installing ---
@@ -311,6 +322,12 @@ Singleton {
             return ;
 
         var beta = root.flowChannel === "beta";
+        if (!beta && !root.available) {
+            root.flow = "";
+            root.sheetOpen = false;
+            return ;
+        }
+
         var tag = root.latestTag !== "" ? root.latestTag : "v" + root.latest;
         var ref = beta ? root.betaSha : tag;
         var url = "https://codeload.github.com/" + root.repo + "/tar.gz/" + (beta ? root.betaSha : "refs/tags/" + encodeURIComponent(tag));
@@ -646,9 +663,7 @@ Singleton {
                 root.gotResponse = true;
                 if (code === 404) {
                     // a real answer, not a failure: nothing is published yet
-                    root.problem = "norelease";
-                    root.checkedAt = Date.now();
-                    root.save();
+                    root.noRelease();
                 } else if (code === 403 || code === 429)
                     root.problem = "ratelimited";
                 else if (code !== 200)
@@ -814,6 +829,9 @@ Singleton {
         onLoaded: {
             try {
                 var p = JSON.parse(text());
+                if (p.repo !== root.repo)
+                    return ;
+
                 root.checkedAt = p.checkedAt || 0;
                 root.latest = p.latest || "";
                 root.latestTag = p.tag || "";
