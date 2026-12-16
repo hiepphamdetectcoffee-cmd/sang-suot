@@ -39,6 +39,12 @@ class Unwrapped(unittest.TestCase):
     def test_saved_network(self):
         self.assertNotIn('bits.push("Saved")', read("lucidprefs/WifiRow.qml"))
 
+    def test_installer_lua_autostart_is_not_translated(self):
+        installer = read("installer.qml")
+        note = next(line for line in installer.splitlines() if 'note:' in line and 'hyprland.start' in line)
+        self.assertIn(r'"hl.on(\"hyprland.start\", function () hl.exec_cmd(\"" + root.launcher + "\") end)"', note)
+        self.assertNotIn("I18n.", note)
+
     def test_phone_widget_says(self):
         self.assertIsNone(re.search(r'w\.say\("', read("lucidwidgets/KdeconnectWidget.qml")))
 

@@ -442,7 +442,7 @@ ShellRoot {
                 color: "transparent"
                 shown: root.running
                 elsewhere: root.elsewhere
-                note: !root.hyprKept ? "" : root.hyprNow === "conf" ? "exec-once = " + root.launcher : I18n.tr("hl.on(\"hyprland.start\", function () hl.exec_cmd(\"%1\") end)", root.launcher)
+                note: !root.hyprKept ? "" : root.hyprNow === "conf" ? "exec-once = " + root.launcher : "hl.on(\"hyprland.start\", function () hl.exec_cmd(\"" + root.launcher + "\") end)"
                 visible: opacity > 0.01
                 onLeave: (start) => {
                     return root.leave(start);

@@ -5126,7 +5126,6 @@
   "h:mm AP": "h:mm AP",
   "hidden: %1": "ẩn: %1",
   "hl.dsp.window.close()": "hl.dsp.window.close()",
-  "hl.on(\"hyprland.start\", function () hl.exec_cmd(\"%1\") end)": "hl.on (\"hyprland. start\", hàm () hl.exc_cmd (\"%1\") kết thúc)",
   "hsl()": "Hsl ()",
   "hsl(215, 65%, 53%)": "hsl(215, 65%, 53%)",
   "https://github.com/catppuccin/palette": "https://github.com/catppuccin/palette",
